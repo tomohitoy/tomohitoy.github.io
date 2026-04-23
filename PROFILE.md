@@ -1,13 +1,11 @@
 # 山﨑 智仁 （やまざき ともひと） Tomohito Yamazaki
 
+東京都市大学 新学環設置準備室 講師
 [一般社団法人発起社](http://hokkisha.or.jp/) 代表理事
+ヒロック初等部・中等部 運営チーム リサーチャー
 慶應義塾大学大学院政策・メディア研究科 後期博士課程
-早稲田大学人間科学部 教育コーチ
 拓殖大学工学部 非常勤講師
-ヒロック初等部・中等部
-東京コミュニティスクール初等部 非常勤教育スタッフ
-一般社団法人 FutureEdu 理事
-Google for Education 認定イノベーター（#JPN19）
+早稲田大学人間科学部 教育コーチ
 
 ## Profile
 
@@ -18,16 +16,14 @@ Google for Education 認定イノベーター（#JPN19）
 - 2011年3月 慶應義塾大学環境情報学部 卒業
 - 2013年3月 慶應義塾大学大学院政策・メディア研究科 修士課程 修了（CBプログラム）
 - 2013年4月~2025年3月 慶應義塾大学SFC研究所 上席所員
-- 2015年4月~2021年3月 特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ
+- 2015年4月~2021年3月,2024年9月~2025年3月 特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ
 - 2022年9月 慶應義塾大学大学院政策・メディア研究科 後期博士課程 入学
 - 2023年9月~ 早稲田大学人間科学部(通信課程) 教育コーチ
 - 2024年9月~ 拓殖大学工学部 非常勤講師
-- 2024年9月~ 特定非営利活動法人東京コミュニティスクール初等部 非常勤教育スタッフ
 - 2025年4月~ ヒロック初等・中等部 運営チーム リサーチャー
+- 2026年4月~ 東京都市大学 新学環設置準備室 講師
 
 ## 新着情報 / What's New
-- 2025年9月10日 開発中の数の概念を学ぶゲーム「だいたい算」の登録商標を取得しました．詳細は一般社団法人発起社の[ニュースリリース](http://hokkisha.or.jp/news/2025/09/10/)をご覧ください．
-- 2025年6月15日 2025年11月に広島で開催される授業研究の国際学会 WALS2025 (World Association of Lesson and Learning Studies) にて，ヒロック初等部での理科の探究型学習で行われている足場かけについて口頭発表を行います．発表タイトルは "Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools" です．
 
 ## 担当講義・授業 / Teaching
 
@@ -35,26 +31,22 @@ Google for Education 認定イノベーター（#JPN19）
 
 ### 拓殖大学工学部
 
-- 2024年度秋学期
+- 2024年度後期
   - オープンソースソフトウェア (オンデマンド)
-- 2025年度秋学期
+- 2025年度後期
   - オープンソースソフトウェア (オンデマンド)
   - 情報コミュニケーション技術 (対面)
-
-### 東京コミュニティスクール初等部
-
-- 2024年度後期
-  - G2 IT
-  - G3 IT
-  - G4 IT
-- 2025年度
-  - G5 IT
-  - G6 算数
+- 2026年度前期
+  - 情報コミュニケーション技術 (対面)
+- 2026年度後期
+  - オープンソースソフトウェア (オンデマンド)
 
 ### ヒロック中等部
 
 - 2025年度
   - STEAMⅢ
+- 2026年度
+  - STEAMⅢ, Ⅳ
 
 ## 研究 / Research
 
@@ -70,6 +62,8 @@ Google for Education 認定イノベーター（#JPN19）
 - [Yamazaki, T, Imai, M (2023), A Cognitive and Metacognitive Diagnostic Assessment System: TATSUJIN Test ICT, Paper Presented at *2023 IEEE International Conference on Engineering, Technology & Education (TALE)*, Auckland, New Zealand, 2023](https://ieeexplore.ieee.org/document/10398302/)
 
 ### 教育の質的研究
+
+- Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025
 - Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011
 
 ### Misc
@@ -85,6 +79,8 @@ Google for Education 認定イノベーター（#JPN19）
 - 2022年10月14日 So You Think You Can't Innovate? Think Again: bridge learning "Connecting Teachers by Building Community of Learner-Centered Practice", at Labuan Matriculation College, Malaysia, Oct. 14th 2022
 
 ## 受賞・特許・商標 / Awards, Patents & Trademarks
+
+- 2025年9月10日「だいたい算」登録商標 第6966525号
 
 ### これまでの活動のなかで頂いた賞や特許・商標です．
 
@@ -119,8 +115,8 @@ Google for Education 認定イノベーター（#JPN19）
 - 2020年9月~2023年1月 ブリッジラーニング：学習者中心の学びを実践するための，(1)児童生徒への理解を深め，(2)プロジェクト型学習をデザインする研修シリーズと学校の先生のためのオンラインコミュニティ
 - 2021年7月28日 プロジェクト型学習の研修 @私立和光中学校
 - 2023年9月8日 スーパーサイエンスハイスクール（ＳＳＨ）科学的探究クラスの科学教育・統計教育の研修 @神奈川県立平塚江南高校
-- 2024年8月9日，2025年3月26日，2025年5月14日，2025年8月1日 探究型学習の研修 @公立オルタナティブスクール
-- 2025年8月30日，2025年9月17日，2025年10月7日 PBLアドバイザー @福山暁の星女子中学校・高等学校
+- 2024年8月9日，2025年3月26日，5月14日，8月1日, 12月26日, 2026年4月14日 探究型学習の研修 @公立オルタナティブスクール
+- 2025年8月30日，9月17日，10月7日, 10月14日, 11月7日, 11月15日, 2026年3月5日 PBLアドバイザー @福山暁の星女子中学校・高等学校
 
 ### 一般・子ども向けのワークショップ
 
@@ -182,6 +178,7 @@ Google for Education 認定イノベーター（#JPN19）
 
 ## Contact
 
+- Researchmap: [山﨑 智仁](https://researchmap.jp/tomohitoy)
 - Twitter: [@tomohitoy](https://twitter.com/tomohitoy)
 - Facebook: [Tomohito Yamazaki](https://www.facebook.com/tomohito.yamazaki)
 - Instagram: [@tomohitoy](https://www.instagram.com/tomohitoy/)

@@ -63,9 +63,14 @@ class PortfolioApp {
         enLink.href = `${basePath}index.en.html`;
         enLink.textContent = this.content.languageSwitcher.en;
         if (this.currentLang === 'en') enLink.classList.add('active');
+
+        const aiLink = document.createElement('a');
+        aiLink.href = `${basePath}index.ai.html`;
+        aiLink.textContent = this.content.languageSwitcher.ai || 'AI向け';
         
         switcherContainer.appendChild(jaLink);
         switcherContainer.appendChild(enLink);
+        switcherContainer.appendChild(aiLink);
     }
     
     /**
@@ -186,11 +191,23 @@ class PortfolioApp {
         
         // Add social media links
         if (siteContent.social) {
+            // Researchmap
+            if (siteContent.social.researchmap) {
+                const researchmap = document.createElement('a');
+                researchmap.href = siteContent.social.researchmap;
+                researchmap.target = '_blank';
+                researchmap.rel = 'noopener noreferrer';
+                researchmap.innerHTML = '<i class="fas fa-book-open"></i>';
+                researchmap.title = 'Researchmap';
+                socialLinks.appendChild(researchmap);
+            }
+
             // X (Twitter)
             if (siteContent.social.twitter) {
                 const twitter = document.createElement('a');
                 twitter.href = siteContent.social.twitter;
                 twitter.target = '_blank';
+                twitter.rel = 'noopener noreferrer';
                 twitter.innerHTML = '<i class="fab fa-x-twitter"></i>';
                 twitter.title = 'X (Twitter)';
                 socialLinks.appendChild(twitter);
@@ -201,6 +218,7 @@ class PortfolioApp {
                 const facebook = document.createElement('a');
                 facebook.href = siteContent.social.facebook;
                 facebook.target = '_blank';
+                facebook.rel = 'noopener noreferrer';
                 facebook.innerHTML = '<i class="fab fa-facebook-f"></i>';
                 facebook.title = 'Facebook';
                 socialLinks.appendChild(facebook);
@@ -211,6 +229,7 @@ class PortfolioApp {
                 const instagram = document.createElement('a');
                 instagram.href = siteContent.social.instagram;
                 instagram.target = '_blank';
+                instagram.rel = 'noopener noreferrer';
                 instagram.innerHTML = '<i class="fab fa-instagram"></i>';
                 instagram.title = 'Instagram';
                 socialLinks.appendChild(instagram);
@@ -221,6 +240,7 @@ class PortfolioApp {
                 const github = document.createElement('a');
                 github.href = siteContent.social.github;
                 github.target = '_blank';
+                github.rel = 'noopener noreferrer';
                 github.innerHTML = '<i class="fab fa-github"></i>';
                 github.title = 'GitHub';
                 socialLinks.appendChild(github);

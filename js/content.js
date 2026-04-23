@@ -12,7 +12,8 @@ const siteContent = {
         },
         languageSwitcher: {
             en: "English",
-            ja: "日本語"
+            ja: "日本語",
+            ai: "AI向け"
         },
         cards: {
             profile: {
@@ -68,8 +69,7 @@ const siteContent = {
                     <h3>最新の活動や業績についてお知らせします．</h3>
                     
                     <ul>
-                        <li><strong>2025年9月10日</strong> 開発中の数の概念を学ぶゲーム「だいたい算」の登録商標を取得しました．詳細は一般社団法人発起社の<a href="http://hokkisha.or.jp/news/2025/09/10/" target="_blank" rel="noopener noreferrer">ニュースリリース</a>をご覧ください．</li>
-                        <li><strong>2025年6月15日</strong> 2025年11月に広島で開催される授業研究の国際学会 WALS2025 (World Association of Lesson and Learning Studies) にて，ヒロック初等部での理科の探究型学習で行われている足場かけについて口頭発表を行います．発表タイトルは "Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools" です．</li>
+                        <li>現在準備中です．</li>
                     </ul>
                 `
             },
@@ -80,13 +80,12 @@ const siteContent = {
                     
                     <h3>所属</h3>
                     <ul>
+                        <li>東京都市大学 新学環設置準備室 講師</li>
                         <li>一般社団法人発起社 代表理事</li>
-                        <li>慶應義塾大学大学院政策・メディア研究科 後期博士課程</li>
-                        <li>早稲田大学人間科学部 教育コーチ</li>
-                        <li>拓殖大学工学部 非常勤講師</li>
                         <li>ヒロック初等・中等部 運営チーム リサーチャー</li>
-                        <li>特定非営利活動法人東京コミュニティスクール初等部 非常勤教育スタッフ</li>
-                        <li>Google for Education 認定イノベーター（#JPN19）</li>
+                        <li>慶應義塾大学大学院政策・メディア研究科 後期博士課程</li>
+                        <li>拓殖大学工学部 非常勤講師</li>
+                        <li>早稲田大学人間科学部 教育コーチ</li>
                     </ul>
                     
                     <h3>経歴</h3>
@@ -94,12 +93,12 @@ const siteContent = {
                         <li>2011年3月 慶應義塾大学環境情報学部 卒業</li>
                         <li>2013年3月 慶應義塾大学大学院政策・メディア研究科 修士課程 修了（CBプログラム）</li>
                         <li>2013年4月~2025年3月 慶應義塾大学SFC研究所 上席所員</li>
-                        <li>2015年4月~2021年3月 特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ</li>
+                        <li>2015年4月~2021年3月,2024年9月~2025年3月 特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ</li>
                         <li>2022年9月 慶應義塾大学大学院政策・メディア研究科 後期博士課程 入学</li>
                         <li>2023年9月~ 早稲田大学人間科学部(通信課程) 教育コーチ</li>
                         <li>2024年9月~ 拓殖大学工学部 非常勤講師</li>
-                        <li>2024年9月~ 特定非営利活動法人東京コミュニティスクール初等部 非常勤教育スタッフ</li>
                         <li>2025年4月~ ヒロック初等・中等部 運営チーム リサーチャー</li>
+                        <li>2026年4月~ 東京都市大学 新学環設置準備室 講師</li>
                     </ul>
                 `
             },
@@ -110,32 +109,25 @@ const siteContent = {
                     
                     <h3>拓殖大学工学部</h3>
                     <ul>
-                        <li>2024年度秋学期
+                        <li>2024年度後期
                             <ul>
                                 <li>オープンソースソフトウェア (オンデマンド)</li>
                             </ul>
                         </li>
-                        <li>2025年度秋学期
+                        <li>2025年度後期
                             <ul>
                                 <li>オープンソースソフトウェア (オンデマンド)</li>
                                 <li>情報コミュニケーション技術 (対面)</li>
                             </ul>
                         </li>
-                    </ul>
-                    
-                    <h3>東京コミュニティスクール初等部</h3>
-                    <ul>
-                        <li>2024年度後期
+                        <li>2026年度前期
                             <ul>
-                                <li>G2 IT</li>
-                                <li>G3 IT</li>
-                                <li>G4 IT</li>
+                                <li>情報コミュニケーション技術 (対面)</li>
                             </ul>
                         </li>
-                        <li>2025年度
+                        <li>2026年度後期
                             <ul>
-                                <li>G5 IT</li>
-                                <li>G6 算数</li>
+                                <li>オープンソースソフトウェア (オンデマンド)</li>
                             </ul>
                         </li>
                     </ul>
@@ -145,6 +137,11 @@ const siteContent = {
                         <li>2025年度
                             <ul>
                                 <li>STEAMⅢ</li>
+                            </ul>
+                        </li>
+                        <li>2026年度
+                            <ul>
+                                <li>STEAMⅢ, Ⅳ</li>
                             </ul>
                         </li>
                     </ul>
@@ -172,8 +169,8 @@ const siteContent = {
                         <li>2020年9月~2023年1月 ブリッジラーニング：学習者中心の学びを実践するための，(1)児童生徒への理解を深め，(2)プロジェクト型学習をデザインする研修シリーズと学校の先生のためのオンラインコミュニティ</li>
                         <li>2021年7月28日 プロジェクト型学習の研修 @私立和光中学校</li>
                         <li>2023年9月8日 スーパーサイエンスハイスクール（ＳＳＨ）科学的探究クラスの科学教育・統計教育の研修 @神奈川県立平塚江南高校</li>
-                        <li>2024年8月9日，2025年3月26日，2025年5月14日，2025年8月1日 探究型学習の研修 @公立オルタナティブスクール</li>
-                        <li>2025年8月30日，2025年9月17日，2025年10月7日 PBLアドバイザー @福山暁の星女子中学校・高等学校</li>
+                        <li>2024年8月9日，2025年3月26日，5月14日，8月1日, 12月26日, 2026年4月14日 探究型学習の研修 @公立オルタナティブスクール</li>
+                        <li>2025年8月30日，9月17日，10月7日, 10月14日, 11月7日, 11月15日, 2026年3月5日 PBLアドバイザー @福山暁の星女子中学校・高等学校</li>
                     </ul>
                     
                     <h3>一般・子ども向けのワークショップ</h3>
@@ -270,7 +267,7 @@ const siteContent = {
                     
                     <h3>教師と児童生徒の関わり</h3>
                     <ul>
-                        <li>Yamazaki, T. (2025), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Oral presentation at World Association of Lesson and Learning Studies (WALS2025), Hiroshima, Japan, Nov. 2025.</li>
+                        <li>Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025</li>
                         <li>Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011</li>
                     </ul>
                     
@@ -312,6 +309,7 @@ const siteContent = {
                 title: "連絡先",
                 content: `
                     <p>お問い合わせは以下のアドレスにお願い致します．</p>
+                    <p>Researchmap: <a href="https://researchmap.jp/tomohitoy" target="_blank" rel="noopener noreferrer">山﨑 智仁</a></p>
                     <p>Email: <a href="mailto:yamazaki@hokkisha.or.jp">yamazaki@hokkisha.or.jp</a></p>
                 `
             }
@@ -329,7 +327,8 @@ const siteContent = {
         },
         languageSwitcher: {
             en: "English",
-            ja: "日本語"
+            ja: "日本語",
+            ai: "AI向け"
         },
         cards: {
             profile: {
@@ -385,8 +384,7 @@ const siteContent = {
                     <h3>Stay updated with the latest activities and achievements.</h3>
                     
                     <ul>
-                        <li><strong>September 10, 2025</strong> Obtained a registered trademark for "Daitaisan," a game for learning numerical concepts under development. For details, please see the <a href="http://hokkisha.or.jp/news/2025/09/10/" target="_blank" rel="noopener noreferrer">news release</a> from Hokkisha Inc.</li>
-                        <li><strong>June 15, 2025</strong> Will present at WALS2025 (World Association of Lesson and Learning Studies), an international conference on lesson study to be held in Hiroshima in November 2025. The presentation will discuss scaffolding in inquiry-based science learning at Hillock Primary School. The presentation title is "Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools."</li>
+                        <li>Updates are currently being prepared.</li>
                     </ul>
                 `
             },
@@ -397,13 +395,12 @@ const siteContent = {
                 
                 <h3>Affiliations</h3>
                     <ul>
+                        <li>Lecturer, New Faculty Establishment Office, Tokyo City University</li>
                         <li>CEO, Hokkisha Inc.</li>
-                        <li>Doctoral Student, Graduate School of Media and Governance, Keio University</li>
-                        <li>Educational Coach, School of Human Sciences, Waseda University</li>
-                        <li>Part-time Lecturer, Faculty of Engineering, Takushoku University</li>
                         <li>Researcher, Operations Team, Hillock Primary and Secondary School</li>
-                        <li>Part-time Educational Staff, Tokyo Community School Elementary Division NPO</li>
-                        <li>Google for Education Certified Innovator (#JPN19)</li>
+                        <li>Doctoral Student, Graduate School of Media and Governance, Keio University</li>
+                        <li>Part-time Lecturer, Faculty of Engineering, Takushoku University</li>
+                        <li>Educational Coach, School of Human Sciences, Waseda University</li>
                     </ul>
                     
                     <h3>History</h3>
@@ -411,12 +408,12 @@ const siteContent = {
                         <li>March 2011: Graduated from Faculty of Environment and Information Studies, Keio University</li>
                         <li>March 2013: Completed Master's Program (CB Program), Graduate School of Media and Governance, Keio University</li>
                         <li>April 2013 - March 2025: Senior Researcher, Keio University SFC Research Institute</li>
-                        <li>April 2015 - March 2021: Educational Staff, Tokyo Community School Elementary Division NPO</li>
+                        <li>April 2015 - March 2021, September 2024 - March 2025: Educational Staff, Tokyo Community School Elementary Division NPO</li>
                         <li>September 2022: Entered Doctoral Program, Graduate School of Media and Governance, Keio University</li>
                         <li>September 2023 - Present: Educational Coach, School of Human Sciences (Correspondence Course), Waseda University</li>
                         <li>September 2024 - Present: Part-time Lecturer, Faculty of Engineering, Takushoku University</li>
-                        <li>September 2024 - Present: Part-time Educational Staff, Tokyo Community School Elementary Division NPO</li>
                         <li>April 2025 - Present: Researcher, Operations Team, Hillock Primary and Secondary School</li>
+                        <li>April 2026 - Present: Lecturer, New Faculty Establishment Office, Tokyo City University</li>
                     </ul>
                 `
             },
@@ -427,41 +424,39 @@ const siteContent = {
                     
                     <h3>Takushoku University, Faculty of Engineering</h3>
                     <ul>
-                        <li>Fall Semester 2024
+                        <li>Second Semester 2024
                             <ul>
                                 <li>Open Source Software (On-demand)</li>
                             </ul>
                         </li>
-                        <li>Fall Semester 2025
+                        <li>Second Semester 2025
                             <ul>
                                 <li>Open Source Software (On-demand)</li>
                                 <li>Communication Skills for Information Science (Face-to-face)</li>
                             </ul>
                         </li>
-                    </ul>
-                    
-                    <h3>Tokyo Community School Elementary Division</h3>
-                    <ul>
-                        <li>Second Semester 2024
+                        <li>First Semester 2026
                             <ul>
-                                <li>Grade 2 Information Technology</li>
-                                <li>Grade 3 Information Technology</li>
-                                <li>Grade 4 Information Technology</li>
+                                <li>Communication Skills for Information Science (Face-to-face)</li>
                             </ul>
                         </li>
-                        <li>Academic Year 2025
+                        <li>Second Semester 2026
                             <ul>
-                                <li>Grade 5 Information Technology</li>
-                                <li>Grade 6 Mathematics</li>
+                                <li>Open Source Software (On-demand)</li>
                             </ul>
                         </li>
                     </ul>
                     
-                    <h3>Hiroku Junior High School</h3>
+                    <h3>Hillock Secondary School</h3>
                     <ul>
                         <li>Academic Year 2025
                             <ul>
                                 <li>STEAM III</li>
+                            </ul>
+                        </li>
+                        <li>Academic Year 2026
+                            <ul>
+                                <li>STEAM III, IV</li>
                             </ul>
                         </li>
                     </ul>
@@ -490,8 +485,8 @@ const siteContent = {
                         <li>September 2020 - January 2023: bridge learning: A training series and online community for school teachers to (1) deepen understanding of students and (2) design project-based learning with the learner-centered approach</li>
                         <li>July 28, 2021: Project-based learning training @Wako Private Junior High School</li>
                         <li>September 8, 2023: Super Science High School (SSH) scientific inquiry class science education and statistics education training @Kanagawa Prefectural Hiratsuka Konan High School</li>
-                        <li>August 9, 2024, March 26, 2025, May 14, 2025, August 1, 2025: Inquiry-based learning training @Public Alternative School</li>
-                        <li>August 30, 2025, September 17, 2025, October 7, 2025: PBL Advisory @Fukuyama Akenohoshi Girls' Junior and Senior High School</li>
+                        <li>August 9, 2024, March 26, May 14, August 1, and December 26, 2025, April 14, 2026: Inquiry-based learning training @Public Alternative School</li>
+                        <li>August 30, September 17, October 7, October 14, November 7, and November 15, 2025, March 5, 2026: PBL Advisory @Fukuyama Akenohoshi Girls' Junior and Senior High School</li>
                     </ul>
                     
                     <h3>Workshops for the General Public and Children</h3>
@@ -588,7 +583,7 @@ const siteContent = {
                     
                     <h3>Teacher-Student Interactions</h3>
                     <ul>
-                        <li>Yamazaki, T. (2025), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Oral presentation at World Association of Lesson and Learning Studies (WALS2025), Hiroshima, Japan, Nov. 2025.</li>
+                        <li>Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025</li>
                         <li>Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011</li>
                     </ul>
                     
@@ -643,6 +638,7 @@ const siteContent = {
                 title: "Contact",
                 content: `
                     <p>Please contact me at the address below.</p>
+                    <p>Researchmap: <a href="https://researchmap.jp/tomohitoy" target="_blank" rel="noopener noreferrer">Tomohito Yamazaki</a></p>
                     <p>Email: <a href="mailto:yamazaki@hokkisha.or.jp">yamazaki@hokkisha.or.jp</a></p>
                 `
             },
@@ -654,6 +650,7 @@ const siteContent = {
     
     // Social media platforms
     social: {
+        researchmap: "https://researchmap.jp/tomohitoy",
         twitter: "https://twitter.com/tomohitoy",
         facebook: "https://www.facebook.com/tomohito.yamazaki",
         instagram: "https://www.instagram.com/tomohitoy/",
