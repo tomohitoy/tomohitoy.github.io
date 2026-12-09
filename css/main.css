@@ -404,7 +404,8 @@ em {
 
 .kv-list > li {
   display: grid;
-  grid-template-columns: minmax(0, 12em) minmax(0, 1fr);
+  /* 13em fits one Japanese date range ("2013年4月 - 2025年3月") on a line */
+  grid-template-columns: minmax(0, 13em) minmax(0, 1fr);
   gap: 0.125rem 1.5rem;
   align-items: baseline;
   margin: 0;
@@ -416,6 +417,8 @@ em {
   color: var(--moegi);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  /* wrap only at spaces, so a date such as "2025年3月" never splits */
+  word-break: keep-all;
 }
 
 .section__body .kv-list__value {
