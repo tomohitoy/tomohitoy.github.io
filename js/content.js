@@ -69,13 +69,13 @@ const siteContent = {
                     <ul class="kv-list">
                         <li><span class="kv-list__key">2011年3月</span><span class="kv-list__value">慶應義塾大学環境情報学部 卒業</span></li>
                         <li><span class="kv-list__key">2013年3月</span><span class="kv-list__value">慶應義塾大学大学院政策・メディア研究科 修士課程 修了（CBプログラム）</span></li>
-                        <li><span class="kv-list__key">2013年4月~2025年3月</span><span class="kv-list__value">慶應義塾大学SFC研究所 上席所員</span></li>
-                        <li><span class="kv-list__key">2015年4月~2021年3月, 2024年9月~2025年3月</span><span class="kv-list__value">特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ</span></li>
+                        <li><span class="kv-list__key">2013年4月 - 2025年3月</span><span class="kv-list__value">慶應義塾大学SFC研究所 上席所員</span></li>
+                        <li><span class="kv-list__key">2015年4月 - 2021年3月, 2024年9月 - 2025年3月</span><span class="kv-list__value">特定非営利活動法人東京コミュニティスクール初等部 教育スタッフ</span></li>
                         <li><span class="kv-list__key">2022年9月</span><span class="kv-list__value">慶應義塾大学大学院政策・メディア研究科 後期博士課程 入学</span></li>
-                        <li><span class="kv-list__key">2023年9月~</span><span class="kv-list__value">早稲田大学人間科学部(通信課程) 教育コーチ</span></li>
-                        <li><span class="kv-list__key">2024年9月~</span><span class="kv-list__value">拓殖大学工学部 非常勤講師</span></li>
-                        <li><span class="kv-list__key">2025年4月~</span><span class="kv-list__value">ヒロック初等部中等部 リサーチャー</span></li>
-                        <li><span class="kv-list__key">2026年4月~</span><span class="kv-list__value">東京都市大学 創発デザイン工学環設置準備室 講師</span></li>
+                        <li><span class="kv-list__key">2023年9月 - 現在</span><span class="kv-list__value">早稲田大学人間科学部(通信課程) 教育コーチ</span></li>
+                        <li><span class="kv-list__key">2024年9月 - 現在</span><span class="kv-list__value">拓殖大学工学部 非常勤講師</span></li>
+                        <li><span class="kv-list__key">2025年4月 - 現在</span><span class="kv-list__value">ヒロック初等部中等部 リサーチャー</span></li>
+                        <li><span class="kv-list__key">2026年4月 - 現在</span><span class="kv-list__value">東京都市大学 創発デザイン工学環設置準備室 講師</span></li>
                     </ul>
                 `
             },
@@ -180,8 +180,8 @@ const siteContent = {
 
                     <h3>学校のアドバイザリー</h3>
                     <ul>
-                        <li>2023年3月~ ソライスクール，キッズドームソライ学童で実践しているプロジェクト型学習・マイプロジェクトのアドバイザー @株式会社SHONAI</li>
-                        <li>2023年7月~ 探究テーマ学習のアドバイザー @ヒロック初等部・中等部</li>
+                        <li>2023年3月 - 現在 ソライスクール，キッズドームソライ学童で実践しているプロジェクト型学習・マイプロジェクトのアドバイザー @株式会社SHONAI</li>
+                        <li>2023年7月 - 現在 探究テーマ学習のアドバイザー @ヒロック初等部・中等部</li>
                         <li>2024年6月 高専生・講師のイノベーションプロジェクトの外部評価者 @Labuan Matriculation College</li>
                         <li>2025年4月 高専生・講師のイノベーションプロジェクトの外部評価者 @Labuan Matriculation College</li>
                     </ul>
@@ -190,7 +190,7 @@ const siteContent = {
                     <ul>
                         <li><a href="https://tokyocs.org/5322">2019年6月16日および6月30日</a> 教員向けプログラミング的思考ワークショップ『プログラミングは，ことば．』 @東京コミュニティスクール</li>
                         <li><a href="https://tokyocs.org/7293">2020年2月16日</a>, <a href="https://tokyocs.org/7595">2020年6月13日</a>, <a href="https://tokyocs.org/11169">2023年2月25日</a>, <a href="https://tokyocs.org/11796">2023年6月17日</a> 挑戦を後押しする関わり方を学ぶための大人向けワークショップ『挑学のすすめ』 @東京コミュニティスクール</li>
-                        <li>2020年9月~2023年1月 ブリッジラーニング：学習者中心の学びを実践するための，(1)児童生徒への理解を深め，(2)プロジェクト型学習をデザインする研修シリーズと学校の先生のためのオンラインコミュニティ</li>
+                        <li>2020年9月 - 2023年1月 ブリッジラーニング：学習者中心の学びを実践するための，(1)児童生徒への理解を深め，(2)プロジェクト型学習をデザインする研修シリーズと学校の先生のためのオンラインコミュニティ</li>
                         <li>2021年7月28日 プロジェクト型学習の研修 @私立和光中学校</li>
                         <li>2023年9月8日 スーパーサイエンスハイスクール（ＳＳＨ）科学的探究クラスの科学教育・統計教育の研修 @神奈川県立平塚江南高校</li>
                         <li>2024年8月9日，2025年3月26日，5月14日，8月1日, 12月26日, 2026年4月14日 探究型学習の研修 @公立オルタナティブスクール</li>
