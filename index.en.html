@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Profile website featuring Tomohito Yamazaki's research and educational activities in inquiry-based learning, programming education, learning science, educational psychology and educational technology | Keio University">
-    <meta name="keywords" content="Tomohito Yamazaki, 山﨑智仁, 山崎智仁, Keio University, inquiry-based learning, education, programming education, learning science, educational psychology, educational technology, Research-Practitioner">
-    <title>Tomohito Yamazaki's Profile</title>
+    <meta name="description" content="Profile website featuring Tomohito N. Yamazaki's research and educational activities in inquiry-based learning, programming education, learning science, educational psychology and educational technology | Keio University">
+    <meta name="keywords" content="Tomohito N. Yamazaki, Tomohito Yamazaki, 山﨑智仁, 山崎智仁, Keio University, inquiry-based learning, education, programming education, learning science, educational psychology, educational technology, Research-Practitioner">
+    <title>Tomohito N. Yamazaki's Profile</title>
     
     <!-- Favicon -->
     <link rel="icon" href="favicon.ico">
@@ -21,32 +21,38 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tomohitoy.com/index.en.html">
-    <meta property="og:title" content="Tomohito Yamazaki | Inquiry-Based Learning, Programming Education, Learning Science, Educational Psychology and Educational Technology | Keio University">
-    <meta property="og:description" content="Profile website featuring Tomohito Yamazaki's, research and educational activities in inquiry-based learning, programming education, cognitive science, and educational technology">
+    <meta property="og:title" content="Tomohito N. Yamazaki | Inquiry-Based Learning, Programming Education, Learning Science, Educational Psychology and Educational Technology | Keio University">
+    <meta property="og:description" content="Profile website featuring Tomohito N. Yamazaki's, research and educational activities in inquiry-based learning, programming education, cognitive science, and educational technology">
     <meta property="og:image" content="https://tomohitoy.com/img/profile.jpg">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://tomohitoy.com/index.en.html">
-    <meta property="twitter:title" content="Tomohito Yamazaki | Inquiry-Based Learning, Programming Education, Learning Science, Educational Psychology and Educational Technology | Keio University">
-    <meta property="twitter:description" content="Profile website featuring Tomohito Yamazaki's, research and educational activities in inquiry-based learning, programming education, cognitive science, and educational technology">
+    <meta property="twitter:title" content="Tomohito N. Yamazaki | Inquiry-Based Learning, Programming Education, Learning Science, Educational Psychology and Educational Technology | Keio University">
+    <meta property="twitter:description" content="Profile website featuring Tomohito N. Yamazaki's, research and educational activities in inquiry-based learning, programming education, cognitive science, and educational technology">
     <meta property="twitter:image" content="https://tomohitoy.com/img/profile.jpg">
     
+    <meta name="theme-color" content="#006e54">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPMincho:wght@400;700&family=Zen+Old+Mincho:wght@500;600&display=swap">
+
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    
+
     <!-- CSS Files -->
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/modal.css">
     
     <!-- Structured Data - Person -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Tomohito Yamazaki",
-      "alternateName": ["山﨑 智仁", "山崎 智仁"],
+      "name": "Tomohito N. Yamazaki",
+      "alternateName": ["Tomohito Yamazaki", "山﨑 智仁", "山崎 智仁"],
       "jobTitle": "Research-Practitioner",
       "affiliation": [
         {
@@ -72,160 +78,62 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Tomohito Yamazaki Consulting & Advisory",
+      "name": "Tomohito N. Yamazaki Consulting & Advisory",
       "description": "Advisory services for inquiry-based learning, PBL, and ICT implementation in educational settings; business data analysis consulting",
       "url": "https://tomohitoy.com/index.en.html",
       "serviceType": ["Educational Advisory", "Data Analysis Consulting", "System Development"],
       "provider": {
         "@type": "Person",
-        "name": "Tomohito Yamazaki"
+        "name": "Tomohito N. Yamazaki"
       }
     }
     </script>
 </head>
 <body class="en">
-    <!-- Language Switcher -->
-    <div class="language-switcher"></div>
-    
-    <div class="container">
-        <!-- Bento Grid Layout -->
-        <!-- Bento Grid Layout -->
-        <div class="bento-grid">
-            <!-- Profile Card -->
-            <div class="card card-profile" data-card="profile">
-                <div class="card-header">
-                    <h2 class="card-title">Tomohito Yamazaki</h2>
-                </div>
-                <div class="card-body">
-                    A Research-Practitioner building theories and systems while teaching in alternative schools.
-                </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-title" href="#top">Tomohito N. Yamazaki</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+                <span class="nav-toggle__label">Menu</span>
+            </button>
+            <div class="site-menu" id="site-menu">
+                <nav class="site-nav" aria-label="Page sections">
+                    <ul class="site-nav__list"><!-- Populated from js/content.js --></ul>
+                </nav>
+                <div class="language-switcher" role="group" aria-label="Language"><!-- Populated by js/main.js --></div>
             </div>
-            
-            <!-- Profile Image Card -->
-            <div class="card card-profile-image card-image" data-card="image">
-                <img src="img/profile.jpg" alt="Tomohito Yamazaki - Research-Practitioner at Keio University, specialist in inquiry-based learning, programming education, and cognitive science">
-            </div>
-            
-            <!-- Contact Card -->
-            <div class="card card-contact" data-card="contact">
-                <div class="card-header">
-                    <h2 class="card-title">Contact</h2>
-                    <div class="card-subtitle">Get in Touch</div>
-                </div>
-                <div class="card-body">
-                    <!-- Content will be populated by JavaScript -->
-                </div>
-            </div>
-            
-            <!-- What's New Card (Academic) -->
-            <div class="card academic-card activity-card card-whats-new" data-card="whatsNew">
-                <div class="card-header">
-                    <h2 class="card-title">What's New</h2>
-                    <div class="card-subtitle">Latest Updates</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-newspaper"></i>
-                </div>
-                <div class="card-body">
-                    Stay updated with the latest activities and achievements.
-                </div>
-            </div>
-            
-            <!-- Teaching Card (Academic) -->
-            <div class="card academic-card activity-card card-teaching" data-card="teaching">
-                <div class="card-header">
-                    <h2 class="card-title">Teaching</h2>
-                    <div class="card-subtitle">Classes & Lectures</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div class="card-body">
-                    Teaches STEAM to students from elementary to university students.
-                </div>
-            </div>
-            
-            <!-- Research Card (Academic) -->
-            <div class="card academic-card activity-card card-research" data-card="research">
-                <div class="card-header">
-                    <h2 class="card-title">Research</h2>
-                    <div class="card-subtitle">Academic Work</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-microscope"></i>
-                </div>
-                <div class="card-body">
-                    Researches human learning from both data-driven and descriptive approaches.
-                </div>
-            </div>
-            
-            <!-- Awards & Patents Card (Academic) -->
-            <div class="card academic-card activity-card card-awards" data-card="awards">
-                <div class="card-header">
-                    <h2 class="card-title">Awards, Patents & Trademarks</h2>
-                    <div class="card-subtitle">Achievements</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-trophy"></i>
-                </div>
-                <div class="card-body">
-                    Awards, patents, and trademarks received through various activities.
-                </div>
-            </div>
-            
-            <!-- Advisory Card (Professional) -->
-            <div class="card professional-card activity-card card-advisory" data-card="advisory">
-                <div class="card-header">
-                    <h2 class="card-title">School Advisory</h2>
-                    <div class="card-subtitle">Educational Support</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-lightbulb"></i>
-                </div>
-                <div class="card-body">
-                    Provides inquiry-based learning and digitalization training and support.
-                </div>
-            </div>
-            
-            <!-- Consulting Card (Professional) -->
-            <div class="card professional-card activity-card card-consulting" data-card="consulting">
-                <div class="card-header">
-                    <h2 class="card-title">Business Consulting</h2>
-                    <div class="card-subtitle">Data Analysis</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-chart-line"></i>
-                </div>
-                <div class="card-body">
-                    Analyzes business data to problem identification and solutions.
-                </div>
-            </div>
-            
-            <!-- Software Development Card (Professional) -->
-            <div class="card professional-card activity-card card-software" data-card="software">
-                <div class="card-header">
-                    <h2 class="card-title">Software Development</h2>
-                    <div class="card-subtitle">System Construction</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-code"></i>
-                </div>
-                <div class="card-body">
-                    Develops data-driven systems for user experience.
-                </div>
-            </div>
-            
-            <!-- No placeholder card needed anymore as per user request -->
         </div>
-    
-    <!-- Footer -->
-    <footer class="footer">
-        © 2025 Tomohito Yamazaki
-    </footer>
-    
+    </header>
+
+    <main id="main">
+        <!-- Hero: photo, name and affiliations -->
+        <section class="hero" id="top" aria-label="Profile">
+            <div class="hero__inner">
+                <img class="hero__photo" src="img/profile.jpg" width="800" height="800" alt="Tomohito N. Yamazaki - Research-Practitioner at Keio University, specialist in inquiry-based learning, programming education, and cognitive science">
+                <div class="hero__text">
+                    <h1 class="hero__name">Tomohito N. Yamazaki</h1>
+                    <p class="hero__reading" lang="ja">山﨑 智仁</p>
+                    <ul class="hero__affiliations"><!-- Populated from js/content.js --></ul>
+                    <ul class="hero__sub-affiliations"><!-- Populated from js/content.js --></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sections (news, bio, research, ...) rendered from js/content.js -->
+        <div id="sections"></div>
+
+        <noscript>
+            <p class="noscript">This page uses JavaScript to display its content. The full profile is also available on the <a href="index.ai.html">plain-text page (AI向け)</a>.</p>
+        </noscript>
+    </main>
+
+    <footer class="site-footer">© 2026 Tomohito N. Yamazaki</footer>
+
     <!-- JavaScript Files -->
     <script src="js/content.js"></script>
-    <script src="js/modal.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

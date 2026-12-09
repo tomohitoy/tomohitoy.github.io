@@ -1,1 +1,1 @@
-# Tomohito Yamazaki's website
+# Tomohito N. Yamazaki's website

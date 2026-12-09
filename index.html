@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="山﨑 智仁（やまざき ともひと）のプロフィール，研究・教育活動，探究型学習，プログラミング教育，学習科学，教育心理学，教育工学に関する情報をまとめたウェブサイト | 慶應義塾大学">
     <meta name="keywords" content="山﨑智仁, 山崎智仁, 慶應, 探究型学習, 教育, プログラミング教育, 学習科学, 教育心理学, 教育工学, Research-Practitioner">
-    <title>山﨑 智仁 - Tomohito Yamazaki のウェブサイト</title>
+    <title>山﨑 智仁 - Tomohito N. Yamazaki のウェブサイト</title>
     
     <!-- Favicon -->
     <link rel="icon" href="favicon.ico">
@@ -32,13 +32,19 @@
     <meta property="twitter:description" content="山﨑 智仁（やまざき ともひと）のプロフィール，研究・教育活動，探究型学習，プログラミング教育，学習科学，教育心理学，教育工学に関する情報">
     <meta property="twitter:image" content="https://tomohitoy.com/img/profile.jpg">
     
+    <meta name="theme-color" content="#006e54">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPMincho:wght@400;700&family=Zen+Old+Mincho:wght@500;600&display=swap">
+
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
-    
+
     <!-- CSS Files -->
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/modal.css">
     
     <!-- Structured Data - Person -->
     <script type="application/ld+json">
@@ -46,7 +52,7 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "山﨑 智仁",
-      "alternateName": ["山崎 智仁", "Tomohito Yamazaki"],
+      "alternateName": ["山崎 智仁", "Tomohito N. Yamazaki", "Tomohito Yamazaki"],
       "jobTitle": "Research-Practitioner",
       "affiliation": [
         {
@@ -84,148 +90,50 @@
     </script>
 </head>
 <body class="ja">
-    <!-- Language Switcher -->
-    <div class="language-switcher"></div>
-    
-    <div class="container">
-        <!-- Bento Grid Layout -->
-        <!-- Bento Grid Layout -->
-        <div class="bento-grid">
-            <!-- Profile Card -->
-            <div class="card card-profile" data-card="profile">
-                <div class="card-header">
-                    <h2 class="card-title">山﨑 智仁 （やまざき ともひと）</h2>
-                </div>
-                <div class="card-body">
-                    オルタナティブな教育の現場で実践しながら理論とシステムを構築する，研究的実践家（Research-Practitioner）です．
-                </div>
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-title" href="#top">山﨑 智仁</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+                <span class="nav-toggle__label">メニュー</span>
+            </button>
+            <div class="site-menu" id="site-menu">
+                <nav class="site-nav" aria-label="ページ内ナビゲーション">
+                    <ul class="site-nav__list"><!-- Populated from js/content.js --></ul>
+                </nav>
+                <div class="language-switcher" role="group" aria-label="言語の切り替え"><!-- Populated by js/main.js --></div>
             </div>
-            
-            <!-- Profile Image Card -->
-            <div class="card card-profile-image card-image" data-card="image">
-                <img src="img/profile.jpg" alt="山﨑 智仁 (やまざき ともひと) - 慶應義塾大学大学院 研究的実践家 (Research-Practitioner) 探究型学習・プログラミング教育・認知科学">
-            </div>
-            
-            <!-- Contact Card -->
-            <div class="card card-contact" data-card="contact">
-                <div class="card-header">
-                    <h2 class="card-title">連絡先</h2>
-                    <div class="card-subtitle">Contact</div>
-                </div>
-                <div class="card-body">
-                    <!-- Content will be populated by JavaScript -->
-                </div>
-            </div>
-            
-            <!-- What's New Card (Academic) -->
-            <div class="card academic-card activity-card card-whats-new" data-card="whatsNew">
-                <div class="card-header">
-                    <h2 class="card-title">新着情報</h2>
-                    <div class="card-subtitle">What's New</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-newspaper"></i>
-                </div>
-                <div class="card-body">
-                    最新の活動や業績についてお知らせします．
-                </div>
-            </div>
-            
-            <!-- Teaching Card (Academic) -->
-            <div class="card academic-card activity-card card-teaching" data-card="teaching">
-                <div class="card-header">
-                    <h2 class="card-title">担当講義・授業</h2>
-                    <div class="card-subtitle">Teaching</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-                <div class="card-body">
-                    小学校から大学まで，幅広くプログラミング教育や探究型の学習を実践しています．
-                </div>
-            </div>
-            
-            <!-- Research Card (Academic) -->
-            <div class="card academic-card activity-card card-research" data-card="research">
-                <div class="card-header">
-                    <h2 class="card-title">研究</h2>
-                    <div class="card-subtitle">Research</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-microscope"></i>
-                </div>
-                <div class="card-body">
-                    学習者の認知プロセスやメタ認知を，データと記述の両側面で研究しています．
-                </div>
-            </div>
-            
-            <!-- Awards & Patents Card (Academic) -->
-            <div class="card academic-card activity-card card-awards" data-card="awards">
-                <div class="card-header">
-                    <h2 class="card-title">受賞・特許・商標</h2>
-                    <div class="card-subtitle">Awards, Patents & Trademarks</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-trophy"></i>
-                </div>
-                <div class="card-body">
-                    これまでの活動のなかで頂いた賞や特許・商標です．
-                </div>
-            </div>
-            
-            <!-- Advisory Card (Professional) -->
-            <div class="card professional-card activity-card card-advisory" data-card="advisory">
-                <div class="card-header">
-                    <h2 class="card-title">学校アドバイザリー</h2>
-                    <div class="card-subtitle">School Advisory</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-lightbulb"></i>
-                </div>
-                <div class="card-body">
-                    教育現場での探究型学習やPBL，ICT活用を支援します．
-                </div>
-            </div>
-            
-            <!-- Consulting Card (Professional) -->
-            <div class="card professional-card activity-card card-consulting" data-card="consulting">
-                <div class="card-header">
-                    <h2 class="card-title">コンサルティング</h2>
-                    <div class="card-subtitle">Business Consulting</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-chart-line"></i>
-                </div>
-                <div class="card-body">
-                    ビジネスデータを統計的に分析し，課題発見・解決を支援します．
-                </div>
-            </div>
-            
-            <!-- Software Development Card (Professional) -->
-            <div class="card professional-card activity-card card-software" data-card="software">
-                <div class="card-header">
-                    <h2 class="card-title">ソフトウェア開発</h2>
-                    <div class="card-subtitle">Software Development</div>
-                </div>
-                <div class="card-icon">
-                    <i class="fas fa-code"></i>
-                </div>
-                <div class="card-body">
-                    ユーザー体験に配慮したデータ収集・活用システムを構築・実装します．
-                </div>
-            </div>
-            
-            <!-- No placeholder card needed anymore as per user request -->
         </div>
-    
-    <!-- Footer -->
-    <footer class="footer">
-        © 2025 Tomohito Yamazaki
-    </footer>
-    
+    </header>
+
+    <main id="main">
+        <!-- Hero: photo, name and affiliations -->
+        <section class="hero" id="top" aria-label="プロフィール">
+            <div class="hero__inner">
+                <img class="hero__photo" src="img/profile.jpg" width="800" height="800" alt="山﨑 智仁 (やまざき ともひと) - 慶應義塾大学大学院 研究的実践家 (Research-Practitioner) 探究型学習・プログラミング教育・認知科学">
+                <div class="hero__text">
+                    <h1 class="hero__name">山﨑 智仁</h1>
+                    <p class="hero__reading">やまざき ともひと / Tomohito N. Yamazaki</p>
+                    <ul class="hero__affiliations"><!-- Populated from js/content.js --></ul>
+                    <ul class="hero__sub-affiliations"><!-- Populated from js/content.js --></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sections (news, bio, research, ...) rendered from js/content.js -->
+        <div id="sections"></div>
+
+        <noscript>
+            <p class="noscript">このページの表示には JavaScript を使用しています．プロフィールの全文は <a href="index.ai.html">AI向けページ</a> でもご覧いただけます．</p>
+        </noscript>
+    </main>
+
+    <footer class="site-footer">© 2026 Tomohito N. Yamazaki</footer>
+
     <!-- JavaScript Files -->
     <script src="js/content.js"></script>
-    <script src="js/modal.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
