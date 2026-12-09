@@ -190,8 +190,6 @@
 ## Contact
 
 - Researchmap: [山﨑 智仁](https://researchmap.jp/tomohitoy)
-- Twitter: [@tomohitoy](https://twitter.com/tomohitoy)
-- Facebook: [Tomohito Yamazaki](https://www.facebook.com/tomohito.yamazaki)
-- Instagram: [@tomohitoy](https://www.instagram.com/tomohitoy/)
+- ORCID: [0000-0001-8465-3516](https://orcid.org/0000-0001-8465-3516)
 - GitHub: [tomohitoy](https://github.com/tomohitoy)
-- Email: yamazaki@hokkisha.or.jp
+- Email: yamazaki@tcu.ac.jp

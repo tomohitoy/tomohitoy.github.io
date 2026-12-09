@@ -2,7 +2,7 @@
 
 > Personal website of Tomohito N. Yamazaki (山﨑 智仁, やまざき ともひと), a research-practitioner in alternative education, programming education, and learning science, based in Japan. The full profile (Japanese and English) is available as Markdown at https://tomohitoy.com/PROFILE.md.
 
-Name forms: "Tomohito N. Yamazaki" is the English academic name used from 2026 onward. Earlier publications list the same person as "Tomohito Yamazaki" or "Yamazaki, T.". Japanese: 山﨑 智仁 (also written 山崎 智仁).
+Name forms: "Tomohito N. Yamazaki" is the English academic name used from 2026 onward. Earlier publications list the same person as "Tomohito Yamazaki" or "Yamazaki, T.". Japanese: 山﨑 智仁 (also written 山崎 智仁). ORCID iD: 0000-0001-8465-3516 (https://orcid.org/0000-0001-8465-3516).
 
 Current positions:
 
@@ -28,10 +28,10 @@ The pages index.html and index.en.html render their content with JavaScript. For
 ## Research
 
 - [researchmap](https://researchmap.jp/tomohitoy): Full list of publications and presentations, with author-accepted manuscripts where available
+- [ORCID](https://orcid.org/0000-0001-8465-3516): Persistent researcher identifier (0000-0001-8465-3516)
 - ['mitory': A Participatory Ethnography Platform for Capturing Teachers' Scaffolding and Fading Strategies](https://researchmap.jp/tomohitoy/published_papers/55436512): Peer-reviewed full paper, ICQE 2026 (Advances in Quantitative Ethnography, CCIS vol. 3227, Springer), https://doi.org/10.1007/978-3-032-44026-6_11
 - [Broadening science inquiry: a longitudinal lesson study on scaffolding Gen-taiken (living experience) in a Japanese microschool](https://researchmap.jp/tomohitoy/published_papers/54901815): Peer-reviewed article, International Journal for Lesson and Learning Studies, Vol. 15 No. 4, pp. 484–500 (2026), https://doi.org/10.1108/IJLLS-02-2026-0064
 
 ## Optional
 
 - [GitHub](https://github.com/tomohitoy): Software projects
-- [X (Twitter)](https://twitter.com/tomohitoy): @tomohitoy
