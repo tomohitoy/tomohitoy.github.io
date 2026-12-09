@@ -4,3 +4,6 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://tomohitoy.com/sitemap.xml
+
+# Site index for LLMs and AI agents (https://llmstxt.org/)
+# https://tomohitoy.com/llms.txt

@@ -19,6 +19,7 @@ tomohitoy.github.io/
 ├── index.html              # Japanese version homepage
 ├── index.en.html           # English version homepage
 ├── index.ai.html           # Plain-text page for LLMs/agents (embeds PROFILE.md verbatim)
+├── llms.txt                # Site index for LLMs/agents (llmstxt.org format)
 ├── PROFILE.md              # Source of truth for all profile content (bilingual)
 ├── AGENTS.md               # This file - instructions for AI coding agents
 ├── README.md               # Human-readable project documentation
@@ -41,6 +42,7 @@ tomohitoy.github.io/
 1. **Always update PROFILE.md first** with new information in both Japanese and English sections
 2. Then update `js/content.js` to reflect changes from PROFILE.md
 3. Re-embed PROFILE.md into `index.ai.html` (the `<pre class="markdown-source">` block must match PROFILE.md exactly, HTML-escaped)
+4. If titles/affiliations or headline papers changed, also update `llms.txt` and the JSON-LD `worksFor` / `affiliation` in both HTML heads
 4. Only touch `index.html` / `index.en.html` for head metadata or page-shell changes
 
 ### Content Update Workflow
@@ -268,8 +270,16 @@ This site is deployed via GitHub Pages:
 ## SEO and Metadata
 
 - Both HTML files have comprehensive meta tags
-- Structured data (JSON-LD) for Person and ProfessionalService
-- Language alternates properly configured
+- Structured data (JSON-LD) for Person and ProfessionalService. The Person node mirrors the hero: `worksFor` (main titles + part-time posts), `affiliation` (Keio doctoral program), and `sameAs` (the profiles in `siteContent.social`) — keep these in sync with `profile.affiliations` / `profile.subAffiliations`
+- Language alternates: `index.html` and `index.en.html` form the hreflang pair, with `x-default` → `index.en.html`. `index.ai.html` is not a translation, so it stays out of the hreflang cluster
+
+### Crawler and AI-agent access
+
+`index.html` / `index.en.html` render sections with JavaScript, and most AI crawlers do not run JavaScript. They get the full content from these static sources instead:
+
+- `PROFILE.md` — served raw as `text/markdown` by GitHub Pages; advertised via `<link rel="alternate" type="text/markdown">` in every head
+- `index.ai.html` — PROFILE.md embedded as static HTML, linked from the `<noscript>` fallback and listed in `sitemap.xml`
+- `llms.txt` — short site index (name forms, current titles, key links); `robots.txt` points to it
 - Canonical URLs set correctly
 - Open Graph and Twitter Card metadata included
 - Update `sitemap.xml` `<lastmod>` when content changes
