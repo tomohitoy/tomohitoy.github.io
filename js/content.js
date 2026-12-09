@@ -308,7 +308,7 @@ const siteContent = {
                 subtitle: 'Contact',
                 lead: 'お問い合わせは以下のアドレスにお願い致します．',
                 // Rendered from `email` + siteContent.social by main.js
-                email: 'yamazaki@hokkisha.or.jp'
+                email: 'yamazaki@tcu.ac.jp'
             }
         ],
         footer: {
@@ -600,7 +600,7 @@ const siteContent = {
                 title: 'Contact',
                 lead: 'Please contact me at the address below.',
                 // Rendered from `email` + siteContent.social by main.js
-                email: 'yamazaki@hokkisha.or.jp'
+                email: 'yamazaki@tcu.ac.jp'
             }
         ],
         footer: {
@@ -611,9 +611,7 @@ const siteContent = {
     // Social links (shared by both languages, shown in the contact section)
     social: [
         { label: 'Researchmap', icon: 'fas fa-book-open', href: 'https://researchmap.jp/tomohitoy', text: 'researchmap.jp/tomohitoy' },
-        { label: 'X (Twitter)', icon: 'fab fa-x-twitter', href: 'https://twitter.com/tomohitoy', text: '@tomohitoy' },
-        { label: 'Facebook', icon: 'fab fa-facebook-f', href: 'https://www.facebook.com/tomohito.yamazaki', text: 'tomohito.yamazaki' },
-        { label: 'Instagram', icon: 'fab fa-instagram', href: 'https://www.instagram.com/tomohitoy/', text: '@tomohitoy' },
+        { label: 'ORCID', icon: 'fab fa-orcid', href: 'https://orcid.org/0000-0001-8465-3516', text: '0000-0001-8465-3516' },
         { label: 'GitHub', icon: 'fab fa-github', href: 'https://github.com/tomohitoy', text: 'github.com/tomohitoy' }
     ]
 };
