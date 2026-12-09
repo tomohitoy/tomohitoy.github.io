@@ -1,8 +1,11 @@
-# 山﨑 智仁 （やまざき ともひと） Tomohito Yamazaki
+# 山﨑 智仁 （やまざき ともひと） Tomohito N. Yamazaki
 
-東京都市大学 新学環設置準備室 講師
+東京都市大学 創発デザイン工学環設置準備室 講師
 [一般社団法人発起社](http://hokkisha.or.jp/) 代表理事
-ヒロック初等部・中等部 運営チーム リサーチャー
+ヒロック初等部中等部 リサーチャー
+
+サブの所属 / Other affiliations
+
 慶應義塾大学大学院政策・メディア研究科 後期博士課程
 拓殖大学工学部 非常勤講師
 早稲田大学人間科学部 教育コーチ
@@ -20,10 +23,13 @@
 - 2022年9月 慶應義塾大学大学院政策・メディア研究科 後期博士課程 入学
 - 2023年9月~ 早稲田大学人間科学部(通信課程) 教育コーチ
 - 2024年9月~ 拓殖大学工学部 非常勤講師
-- 2025年4月~ ヒロック初等・中等部 運営チーム リサーチャー
-- 2026年4月~ 東京都市大学 新学環設置準備室 講師
+- 2025年4月~ ヒロック初等部中等部 リサーチャー
+- 2026年4月~ 東京都市大学 創発デザイン工学環設置準備室 講師
 
 ## 新着情報 / What's New
+
+- 2026年12月9日 研究業績に新たに5件を追加しました（国際誌論文1件，ICQE2026 フルペーパー，口頭発表1件，WALS2026 Teacher Talk 3件）．
+- December 9, 2026 Added five new research outputs (one international journal article, one ICQE2026 full paper with an oral presentation, and three WALS2026 Teacher Talks).
 
 ## 担当講義・授業 / Teaching
 
@@ -58,12 +64,17 @@
 
 ### 子どもの学びの認知心理学
 
-- [Yamazaki, T. & Imai, M. (2024), Differential Metacognitive Activation in Intuitive versus Reflective Thinking in Classroom Assessment Test, Poster presented at 46th Annual Meeting of the Cognitive Science Society (CogSci 2024), Rotterdam, Netherland, Jul. 2024.](https://drive.google.com/file/d/1pJ-7hTnyoHRn6RWoAJArGa6D7E3vypL_/view?usp=sharing)
-- [Yamazaki, T, Imai, M (2023), A Cognitive and Metacognitive Diagnostic Assessment System: TATSUJIN Test ICT, Paper Presented at *2023 IEEE International Conference on Engineering, Technology & Education (TALE)*, Auckland, New Zealand, 2023](https://ieeexplore.ieee.org/document/10398302/)
+- 【国際学会ポスター発表】[Yamazaki, T. & Imai, M. (2024), Differential Metacognitive Activation in Intuitive versus Reflective Thinking in Classroom Assessment Test, Poster presented at 46th Annual Meeting of the Cognitive Science Society (CogSci 2024), Rotterdam, Netherland, Jul. 2024.](https://drive.google.com/file/d/1pJ-7hTnyoHRn6RWoAJArGa6D7E3vypL_/view?usp=sharing)
+- 【国際学会フルペーパー口頭発表（査読付き）】[Yamazaki, T, Imai, M (2023), A Cognitive and Metacognitive Diagnostic Assessment System: TATSUJIN Test ICT, Paper Presented at *2023 IEEE International Conference on Engineering, Technology & Education (TALE)*, Auckland, New Zealand, 2023](https://ieeexplore.ieee.org/document/10398302/)
 
 ### 教育の質的研究
 
-- Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025
+- 【国際学会フルペーパー口頭発表（査読付き）】Yamazaki, T. (2027). [‘mitory’: A Participatory Ethnography Platform for Capturing Teachers’ Scaffolding and Fading Strategies](https://researchmap.jp/tomohitoy/published_papers/55436512). In: Ohsaki, A., Mochizuki, T., Eagan, B. (eds) Advances in Quantitative Ethnography. ICQE 2026. Communications in Computer and Information Science, vol 3227. Springer, Cham. https://doi.org/10.1007/978-3-032-44026-6_11
+- 【査読付き論文，国際論文誌】Yamazaki T (2026), "[Broadening science inquiry: a longitudinal lesson study on scaffolding Gen-taiken (living experience) in a Japanese microschool](https://researchmap.jp/tomohitoy/published_papers/54901815)". International Journal for Lesson and Learning Studies, Vol. 15 No. 4 pp. 484–500, doi: https://doi.org/10.1108/IJLLS-02-2026-0064
+- 【国際学会，TeacherTalk 口頭発表】Hagiwara, T., & Yamazaki, T. (2026). Transferring a Science Scaffolding Framework to Local Historical Inquiry: A Japanese Microschool Case Study. Teacher Talk presented at the World Association of Lesson Studies (WALS) 2026, Online, November 4, 2026.
+- 【国際学会，TeacherTalk 口頭発表】Yamada, N., & Yamazaki, T. (2026). "Low Floor, High Ceiling" in Early Primary Writing Lessons: A Case Study on UDL Support Options. Teacher Talk presented at the World Association of Lesson Studies (WALS) 2026, Online, November 4, 2026.
+- 【国際学会，TeacherTalk 口頭発表】Gokita, Y., & Yamazaki, T. (2026). Overcoming the "Language Wall" for Invisible Organ Systems: A Case Study of Visualization and Simulation Experiments. Teacher Talk presented at the World Association of Lesson Studies (WALS) 2026, Online, November 4, 2026.
+- 【国際学会フルペーパー口頭発表（査読付き）】Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025
 - Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011
 
 ### Misc

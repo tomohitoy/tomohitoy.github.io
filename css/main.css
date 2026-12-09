@@ -1,526 +1,535 @@
-/* Main CSS for Tomohito Yamazaki's Portfolio Website */
-
-/* Import fonts */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Open+Sans:wght@400;600&family=Roboto:wght@400;700&display=swap');
+/* Main CSS for Tomohito Yamazaki's website
+ *
+ * A text-first, single-column academic layout (reference: susancarey.net),
+ * built around 萌葱色 (moegi) #006e54.
+ *
+ * Page structure:
+ *   .site-header (sticky bar)  → .hero (photo + name band)
+ *   → .section × n (title band + body column) → .site-footer
+ *
+ * Width safety: every grid track uses minmax(0, …) and long strings
+ * (DOIs, URLs) may wrap anywhere, so no width ever forces horizontal scroll.
+ */
 
 /* Variables */
 :root {
-    /* Colors */
-    --primary: #4CAF50;
-    --secondary: #8BC34A;
-    --accent: #009688;
-    --text: #333333;
-    --light-text: #666666;
-    --dark-text-on-light: #333333;
-    --light-text-on-dark: #FFFFFF;
-    --background: #F5F5F5;
-    --card-bg: #FFFFFF;
-    --hover-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-    
-    /* Card Categories */
-    --academic-color: #4CAF50;    /* Green for academic */
-    --professional-color: #009688; /* Teal for professional */
-    
-    /* Fonts */
-    --heading-font-en: 'Roboto', sans-serif;
-    --heading-font-jp: 'Noto Sans JP', sans-serif;
-    --body-font-en: 'Open Sans', sans-serif;
-    --body-font-jp: 'Noto Sans JP', sans-serif;
-    
-    /* Spacing */
-    --container-padding: 2rem;
-    --grid-gap: 1rem;
-    --card-padding: 1.5rem;
+  /* Colors: moegi and its tints */
+  --moegi: #006e54;          /* image color: header, headings, links */
+  --moegi-dark: #00513e;     /* hover */
+  --moegi-tint: #e4efea;     /* hero band */
+  --band: #f2f6f4;           /* section title bands */
+  --ink: #1c2622;            /* body text */
+  --ink-muted: #4a5853;      /* secondary text (7:1 on white) */
+  --rule: #d3e0da;           /* dividers */
+  --surface: #ffffff;
+  --on-moegi: #ffffff;
+
+  /* Fonts (loaded from Google Fonts in each HTML <head>).
+     --font-serif   body text. BIZ UDPMincho: Morisawa's Universal Design
+                    Mincho, drawn for legibility on screen (400 / 700 only).
+     --font-display headings and the name. Zen Old Mincho at 500 / 600:
+                    lighter than a 700 heading, with more weights to choose from. */
+  --font-serif: 'BIZ UDPMincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', serif;
+  --font-display: 'Zen Old Mincho', 'BIZ UDPMincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+
+  /* Layout */
+  --header-height: 3.5rem;
+  --content-width: 46rem;    /* reading column */
+  --wide-width: 62rem;       /* hero */
+  --gutter: clamp(1rem, 4vw, 2rem);
 }
 
-/* Base Styles */
+/* Base */
 html {
-    font-size: 16px;
+  scroll-behavior: smooth;
+  /* keep anchor targets clear of the sticky header */
+  scroll-padding-top: calc(var(--header-height) + 0.5rem);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
-    background-color: var(--background);
-    color: var(--text);
-    font-family: var(--body-font-en);
-    line-height: 1.6;
-    padding: 0;
-    margin: 0;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.85;
 }
 
-/* Language specific styles */
-.ja {
-    font-family: var(--body-font-jp);
+body.en {
+  line-height: 1.7;
 }
 
-.en {
-    font-family: var(--body-font-en);
+a {
+  color: var(--moegi);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: var(--heading-font-en);
-    font-weight: 700;
-    color: var(--primary);
+a:hover {
+  color: var(--moegi-dark);
+  text-decoration-thickness: 2px;
 }
 
-.ja h1, 
-.ja h2, 
-.ja h3, 
-.ja h4, 
-.ja h5, 
-.ja h6 {
-    font-family: var(--heading-font-jp);
+:focus-visible {
+  outline: 3px solid var(--moegi);
+  outline-offset: 2px;
 }
 
-/* Container */
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: var(--container-padding);
+em {
+  font-style: italic;
 }
 
-/* Language Switcher */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.5rem 1rem;
+  background-color: var(--surface);
+  color: var(--moegi);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--moegi);
+  color: var(--on-moegi);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 80rem;
+  min-height: var(--header-height);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.site-header a {
+  color: var(--on-moegi);
+  text-decoration: none;
+}
+
+.site-header :focus-visible {
+  outline-color: var(--on-moegi);
+}
+
+.site-title {
+  min-width: 0;
+  margin-right: auto;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.site-nav__list {
+  display: flex;
+  /* safety net: if fallback fonts run wider, wrap instead of overflowing */
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0 1rem;
+}
+
+.site-nav a,
+.language-switcher a {
+  display: block;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.site-nav a:hover,
+.language-switcher a:hover {
+  border-bottom-color: currentColor;
+}
+
 .language-switcher {
-    display: flex;
-    justify-content: flex-end;
-    padding: 1rem;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 0.875rem;
+  padding-left: 1rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.4);
 }
 
 .language-switcher a {
-    padding: 0.5rem 1rem;
-    margin-left: 0.5rem;
-    border-radius: 4px;
-    font-weight: 500;
-    transition: background-color 0.2s ease;
+  font-size: 0.875rem;
+  opacity: 0.85;
 }
 
-.language-switcher a:hover {
-    background-color: var(--secondary);
-    color: white;
+.language-switcher a[aria-current="page"] {
+  border-bottom-color: currentColor;
+  font-weight: 700;
+  opacity: 1;
 }
 
-.language-switcher a.active {
-    background-color: var(--primary);
-    color: white;
+.nav-toggle {
+  display: none;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  color: var(--on-moegi);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  cursor: pointer;
 }
 
-/* Bento Grid Layout */
-.bento-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: auto;
-    gap: var(--grid-gap);
-    grid-auto-flow: dense;
-    margin: 0 auto;
-    max-width: 1400px;
-    grid-template-areas:
-        "profile profile profile image"
-        "whatsnew activity1 activity2 awards"
-        "activity3 activity4 activity5 contact";
+/* Hero */
+.hero {
+  background-color: var(--moegi-tint);
+  border-bottom: 1px solid var(--rule);
 }
 
-/* Card Groups */
-.academic-card {
-    border-left: 4px solid var(--academic-color);
-    background-color: rgba(76, 175, 80, 0.1) !important;
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+  max-width: var(--wide-width);
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 3.5rem) var(--gutter);
 }
 
-.professional-card {
-    border-left: 4px solid var(--professional-color);
-    background-color: rgba(0, 150, 136, 0.1) !important;
+.hero__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 2px;
 }
 
-/* Card Sizes */
-.card {
-    background-color: var(--card-bg);
-    border-radius: 12px;
-    padding: var(--card-padding);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    cursor: pointer;
-    overflow: hidden;
-    position: relative;
-    display: flex;
-    flex-direction: column;
+.hero__name {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
 }
 
-.card:hover {
-    transform: scale(1.03);
-    box-shadow: var(--hover-shadow);
-}
-/* Card sizing for square cards */
-.activity-card {
-    aspect-ratio: 1/1;
-    width: 100%;
-    height: 100%;
+.hero__reading {
+  margin-top: 0.25rem;
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
 }
 
-/* Ensure all cards in PC layout maintain proper square aspect ratio */
-@media (min-width: 577px) {
-    .activity-card,
-    .card-contact {
-        aspect-ratio: 1/1;
-        height: auto;
-    }
-}
-/* Profile area cards */
-.card-profile {
-    grid-area: profile;
-    height: 100%; /* Let it take the natural height */
+/* Titles (affiliations) are the centerpiece of the hero */
+.hero__affiliations {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--moegi);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  line-height: 1.7;
 }
 
-.card-contact {
-    grid-area: contact;
-    aspect-ratio: 1/1; /* Square aspect ratio */
-    height: auto;
+.hero__affiliations li + li {
+  margin-top: 0.35rem;
 }
 
-.card-profile-image {
-    grid-area: image;
-    aspect-ratio: 1/1; /* Square */
-    padding: 0;
-    width: auto; /* Auto width */
-    max-width: 100%;
-    max-height: 100%;
-    justify-self: center;
+/* Sub affiliations: smaller and muted, below a thin rule */
+.hero__sub-affiliations {
+  margin-top: 1rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  line-height: 1.7;
 }
 
-/* Activity cards with area assignments */
-.card-whats-new {
-    grid-area: whatsnew;
-    background-color: #ffffff !important;
-    border-left: 4px solid #FF9800;
+.hero__sub-affiliations:empty {
+  display: none;
 }
 
-.card-teaching {
-    grid-area: activity1;
+.hero__sub-affiliations li + li {
+  margin-top: 0.15rem;
 }
 
-.card-research {
-    grid-area: activity2;
+/* Sections */
+.section__inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
 }
 
-.card-awards {
-    grid-area: awards;
+.section__header {
+  padding: clamp(1.75rem, 4vw, 2.5rem) 0 clamp(1.25rem, 3vw, 1.75rem);
+  background-color: var(--band);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
 }
 
-.card-advisory {
-    grid-area: activity3;
+.section:first-child .section__header {
+  border-top: 0;
 }
 
-.card-consulting {
-    grid-area: activity4;
+.section__title {
+  color: var(--moegi);
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  font-weight: 600;
+  line-height: 1.35;
 }
 
-.card-software {
-    grid-area: activity5;
+.section__subtitle {
+  margin-top: 0.25rem;
+  color: var(--ink-muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
-.card-placeholder {
-    grid-area: activity6;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(200, 200, 200, 0.1);
-    font-size: 2rem;
-    color: var(--light-text);
+.section__body {
+  padding: clamp(1.75rem, 4vw, 2.5rem) 0 clamp(2.5rem, 6vw, 4rem);
+  /* long DOIs / URLs wrap instead of widening the page */
+  overflow-wrap: anywhere;
 }
 
-.card-placeholder i {
-    font-size: 3rem;
-    opacity: 0.5;
+.section__body .section__lead {
+  margin-bottom: 1.5rem;
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 500;
+  line-height: 1.75;
 }
 
-/* Card Content */
-.card-header {
-    margin-bottom: 1rem;
+.section__body p {
+  margin-bottom: 1rem;
 }
 
-.card-title {
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-    color: var(--primary);
+.section__body h3 {
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  color: var(--moegi-dark);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
 }
 
-.card-subtitle {
-    font-size: 0.9rem;
-    color: var(--light-text);
+.section__body ul {
+  margin-bottom: 1.25rem;
+  padding-left: 1.4em;
+  list-style: disc;
 }
 
-.card-body {
-    flex: 1;
+.section__body ul ul {
+  margin: 0.25rem 0 0.5rem;
+  list-style: circle;
 }
 
-.card-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-    color: var(--accent);
-    text-align: center;
+.section__body li {
+  margin: 0.4rem 0;
+  padding-left: 0.2em;
 }
 
-/* Specific Cards */
-.card-profile {
-    background-color: var(--academic-color);
-    color: var(--light-text-on-dark);
+.section__body li::marker {
+  color: var(--moegi);
 }
 
-.card-profile .card-title {
-    color: var(--light-text-on-dark);
-    font-size: 1.5rem;
+/* Publication lists: one entry per row, separated by rules */
+.section__body .pub-list {
+  padding-left: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
 }
 
-.card-profile .card-subtitle {
-    color: var(--light-text-on-dark);
-    opacity: 0.9;
+/* the h3 already draws a rule right above the list */
+.section__body h3 + .pub-list,
+.section__body h3 + .kv-list {
+  border-top: 0;
 }
 
-.card-image {
-    padding: 0;
-    position: relative;
-    overflow: hidden;
-    border-radius: 12px;
+.pub-list > li {
+  margin: 0;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.7;
 }
 
-.card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 12px;
+.pub-type {
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.35rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--moegi);
+  border-radius: 2px;
+  color: var(--moegi);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.7;
 }
 
-/* Group cards by category */
-.card-research,
-.card-teaching {
-    background-color: rgba(76, 175, 80, 0.1); /* Light academic color */
-    border-left: 4px solid var(--academic-color);
+/* Key–value rows: news (date / text), biography (period / role), contact */
+.section__body .kv-list {
+  padding-left: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
 }
 
-.card-advisory,
-.card-consulting,
-.card-software {
-    background-color: rgba(0, 150, 136, 0.1); /* Light professional color */
-    border-left: 4px solid var(--professional-color);
+.kv-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 12em) minmax(0, 1fr);
+  gap: 0.125rem 1.5rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
-.card-contact {
-    background-color: var(--accent);
-    color: var(--light-text-on-dark);
+.kv-list__key {
+  color: var(--moegi);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
-.card-contact .card-title {
-    color: var(--light-text-on-dark);
+.section__body .kv-list__value {
+  margin: 0;
 }
 
-.card-contact .card-subtitle {
-    color: var(--light-text-on-dark);
-    opacity: 0.9;
+.contact-list .kv-list__key {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  color: var(--ink-muted);
+  font-weight: 400;
 }
 
-.card-contact .social-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1rem;
-}
-
-.card-contact .social-links a {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: background-color 0.2s ease;
-}
-
-.card-contact .social-links a:hover {
-    background-color: rgba(255, 255, 255, 0.4);
+.contact-list .kv-list__key i {
+  width: 1.25em;
+  color: var(--moegi);
+  text-align: center;
 }
 
 /* Footer */
-.footer {
-    text-align: center;
-    padding: 2rem 0;
-    margin-top: 2rem;
-    font-size: 0.9rem;
-    color: var(--light-text);
-}
-/* Responsive Layouts */
-
-/* Responsive Layouts */
-
-/* Large desktops - default layout already defined in the main grid */
-
-/* Medium screens/tablets */
-/* Medium screens/tablets */
-@media (max-width: 1200px) and (min-width: 769px) {
-    .bento-grid {
-        grid-template-columns: repeat(4, 1fr);
-        grid-template-areas:
-            "profile profile profile image"
-            "activity1 activity2 activity3 activity4"
-            "activity5 contact contact contact";
-        gap: 12px;
-    }
-    
-    .card-profile-image {
-        aspect-ratio: 1/1;
-        max-width: 100%;
-        max-height: 100%;
-    }
-}
-/* Small tablets */
-@media (max-width: 768px) {
-    .card {
-        padding: 16px;
-    }
-    
-    .card-title {
-        font-size: 1.1rem;
-    }
-    
-    .card-body {
-        font-size: 0.95rem;
-    }
-    
-    .card-icon {
-        font-size: 2rem;
-    }
+.site-footer {
+  padding: 1.5rem var(--gutter);
+  background-color: var(--moegi);
+  color: var(--on-moegi);
+  font-size: 0.875rem;
+  text-align: center;
 }
 
-/* Mobile phones */
-@media (max-width: 576px) {
-    .bento-grid {
-        grid-template-columns: 1fr 1fr; /* Two column layout for mobile */
-        grid-template-areas:
-            "profile profile"
-            "image whatsnew"
-            "activity1 activity2"
-            "awards activity3"
-            "activity4 activity5"
-            "contact contact";
-        gap: 10px;
-    }
-    
-    /* Make all elements square */
-    .card {
-        aspect-ratio: 1/1;
-        width: 100%;
-    }
-    
-    /* Profile card takes full width but maintains aspect ratio */
+.noscript {
+  max-width: var(--content-width);
+  margin: 2rem auto;
+  padding: 0 var(--gutter);
+}
 
-    .card-profile {
-        aspect-ratio: auto;
-        width: 100%;
-        height: auto;
-    }
-    
-    .card-profile-image {
-        aspect-ratio: 1/1;
-        width: 100%;
-        border: none;
-    }
+/* Responsive */
 
-    .card-profile-image img {
-        border: none;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        border-radius: 12px;
-    }
+/* Below 1280px the English nav no longer fits on one line: collapse it
+   behind a toggle button (keep in sync with DESKTOP_NAV_QUERY in js/main.js) */
+@media (max-width: 1279px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
 
-    .card-consulting {
-        aspect-ratio: 1/1; /* Square like other cards */
-        width: 100%;
-        height: auto;
-    }
+  .site-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: calc(100vh - var(--header-height));
+    overflow-y: auto;
+    padding: 0.25rem var(--gutter) 1rem;
+    background-color: var(--moegi);
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
 
-    .card-software {
-        aspect-ratio: 1/1; /* Square like other cards */
-        width: 100%;
-        height: auto;
-    }
+  .site-header.is-open .site-menu {
+    display: flex;
+  }
 
-    .card-contact {
-        grid-column: 1 / -1; /* Span both columns */
-        width: 100%;
-        height: auto;
-        aspect-ratio: unset !important; /* Override desktop square ratio */
-        padding: 1rem; /* Compact padding for mobile */
-    }
-    
-    /* Contact card specific mobile adjustments */
-    .card-contact .card-header {
-        margin-bottom: 0.5rem;
-    }
-    
-    .card-contact .card-title {
-        font-size: 1rem;
-        margin-bottom: 0.2rem;
-    }
-    
-    .card-contact .card-subtitle {
-        font-size: 0.75rem;
-        margin-bottom: 0.5rem;
-    }
-    
-    .card-contact .card-body {
-        font-size: 0.85rem;
-    }
-    
-    .card-contact .card-body p {
-        margin: 0.3rem 0;
-    }
-    
-    .card-contact .social-links {
-        margin-top: 0.5rem;
-        gap: 0.4rem;
-    }
-    
-    .card-contact .social-links a {
-        width: 32px;
-        height: 32px;
-        font-size: 0.9rem;
-    }
-    
-    .container {
-        padding: 0.5rem;
-    }
-    
-    .card {
-        padding: 12px;
-    }
-    
-    .card-body {
-        font-size: 0.9rem;
-    }
+  .site-nav__list {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0;
+  }
 
-    .academic-card>.card-body,
-    .professional-card>.card-body {
-        display: none;
-    }
+  .site-nav a {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 1rem;
+  }
 
-    .academic-card>.card-title,
-    .professional-card>.card-title {
-        font-size: 0.8rem;
-    }
-    
-    .card-title {
-        font-size: 1rem;
-        margin: 0;
-    }
-    
-    .card-subtitle {
-        font-size: 0.8rem;
-    }
-    
-    .card-icon {
-        font-size: 2.4rem;
-    }
-    
-    /* Ensure all activity cards are proper squares */
-    .activity-card {
-        aspect-ratio: 1/1;
-    }
+  .site-nav a:hover {
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+    text-decoration: underline;
+  }
+
+  .language-switcher {
+    gap: 1.5rem;
+    padding: 0.75rem 0 0;
+    border-left: 0;
+  }
+
+  .language-switcher a {
+    padding: 0.25rem 0;
+    font-size: 0.9375rem;
+  }
+}
+
+/* Narrow screens: stack the hero and the key–value rows */
+@media (max-width: 640px) {
+  .site-header__inner {
+    gap: 0.75rem;
+  }
+
+  .site-title {
+    font-size: 1.0625rem;
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .hero__photo {
+    width: 8.5rem;
+  }
+
+  .kv-list > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

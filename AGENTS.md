@@ -2,14 +2,14 @@
 
 ## Project Overview
 
-This is a personal portfolio website for Tomohito Yamazaki (山﨑 智仁), a Research-Practitioner in alternative education, programming education, and learning science. The website features a bilingual (Japanese and English) interface with a modern bento grid layout showcasing various activities including teaching, research, school advisory, consulting, and software development.
+This is a personal portfolio website for Tomohito N. Yamazaki (山﨑 智仁), a Research-Practitioner in alternative education, programming education, and learning science. The website is bilingual (Japanese and English) and uses a text-first, single-column academic layout (design reference: https://www.susancarey.net/) built around the image color 萌葱色 (moegi, `#006e54`). All activities — news, biography, research, teaching, school advisory, consulting, software development, awards, and contact — are shown inline on one page with in-page navigation.
 
 ### Technology Stack
 
 - **Frontend**: Vanilla JavaScript (ES6+), HTML5, CSS3
-- **Styling**: CSS Grid, CSS Variables for theming
-- **Icons**: Font Awesome 6.4.0
-- **Fonts**: Google Fonts (Noto Sans JP, Open Sans, Roboto)
+- **Styling**: CSS Grid/Flexbox, CSS custom properties for theming
+- **Icons**: Font Awesome 6.7.0 (contact icons and the menu button only)
+- **Fonts**: Google Fonts — BIZ UDPMincho (Morisawa Universal Design Mincho, weights 400/700) for all text, loaded via `<link>` in each HTML `<head>`
 - **Hosting**: GitHub Pages (static site)
 
 ### File Structure
@@ -18,17 +18,17 @@ This is a personal portfolio website for Tomohito Yamazaki (山﨑 智仁), a Re
 tomohitoy.github.io/
 ├── index.html              # Japanese version homepage
 ├── index.en.html           # English version homepage
+├── index.ai.html           # Plain-text page for LLMs/agents (embeds PROFILE.md verbatim)
+├── llms.txt                # Site index for LLMs/agents (llmstxt.org format)
 ├── PROFILE.md              # Source of truth for all profile content (bilingual)
 ├── AGENTS.md               # This file - instructions for AI coding agents
 ├── README.md               # Human-readable project documentation
 ├── css/
-│   ├── main.css           # Main styles including bento grid layout
-│   ├── modal.css          # Modal dialog styles
+│   ├── main.css           # All site styles (header, hero, sections, responsive rules)
 │   └── reset.css          # CSS reset
 ├── js/
-│   ├── content.js         # All site content in Japanese and English
-│   ├── main.js            # Main application logic
-│   └── modal.js           # Modal functionality
+│   ├── content.js         # All site content in Japanese and English (pure data)
+│   └── main.js            # Renders nav, hero and sections from content.js; mobile menu
 └── img/
     └── profile.jpg        # Profile image
 ```
@@ -41,7 +41,9 @@ tomohitoy.github.io/
 
 1. **Always update PROFILE.md first** with new information in both Japanese and English sections
 2. Then update `js/content.js` to reflect changes from PROFILE.md
-3. Finally, verify changes in `index.html` and `index.en.html` if structural changes are needed
+3. Re-embed PROFILE.md into `index.ai.html` (the `<pre class="markdown-source">` block must match PROFILE.md exactly, HTML-escaped)
+4. If titles/affiliations or headline papers changed, also update `llms.txt` and the JSON-LD `worksFor` / `affiliation` in both HTML heads
+4. Only touch `index.html` / `index.en.html` for head metadata or page-shell changes
 
 ### Content Update Workflow
 
@@ -53,34 +55,69 @@ When adding new achievements, news, or updating sections:
    - Ensure dates are formatted consistently (YYYY年MM月DD日 for Japanese, Month DD, YYYY for English)
 
 2. **Update js/content.js**:
-   - Locate the relevant section in both `ja` and `en` objects
+   - Find the section by `id` in both `ja.sections` and `en.sections`
    - Add new content maintaining the same structure
    - Use proper HTML tags in content strings
-   - Keep modal content synchronized with card summaries
+   - External links only need a plain `href`; `main.js` adds `target="_blank" rel="noopener noreferrer"` to every `http(s)` link automatically
 
-3. **Update HTML files** (only if adding new card types):
-   - Add new card elements to both `index.html` and `index.en.html`
-   - Use appropriate `data-card` attributes matching content.js keys
-   - Maintain bento grid structure
+3. **Update index.ai.html** so its embedded PROFILE.md copy matches
 
-4. **Update CSS** (if new card types added):
-   - Add grid-area assignments in `css/main.css`
-   - Update grid-template-areas in `.bento-grid`
-   - Add any specific styling for new card types
+### content.js Structure
+
+```javascript
+siteContent = {
+    ja: {
+        meta: { title, description },
+        languageSwitcher: { ja, en, ai },
+        ui: { menuOpen, menuClose },          // mobile menu button labels
+        profile: {                            // hero band at the top
+            name, reading,
+            affiliations: ['...', '...'],     // main titles (HTML strings)
+            subAffiliations: ['...', '...']   // smaller, muted list below
+        },
+        sections: [                           // rendered in this order
+            {
+                id: 'research',               // in-page anchor (#research)
+                nav: '研究',                   // header menu label (keep short)
+                title: '研究',                 // section heading
+                subtitle: 'Research',         // optional small label (ja only)
+                lead: '...',                  // optional lead sentence
+                content: `<h3>...</h3><ul>...</ul>`
+            },
+            // ...
+            { id: 'contact', nav, title, subtitle, lead, email }  // body built by main.js
+        ],
+        footer: { copyright }
+    },
+    en: { /* same shape; subtitles omitted */ },
+    social: [ { label, icon, href, text } ]  // shared; shown in the contact section
+}
+```
 
 ### Content Sections
 
-The website has the following main sections:
+Sections appear in this order (by `id`):
 
-- **Profile** (`profile`): Basic introduction and affiliations
-- **What's New** (`whatsNew`): Latest news and announcements (white background with orange border for emphasis)
-- **Teaching** (`teaching`): Academic courses and classes (academic-card: green background)
-- **Research** (`research`): Publications, presentations, invited talks (academic-card: green background)
-- **Awards & Trademarks** (`awards`): Awards, prizes, patents, and trademarks (academic-card: green background)
-- **School Advisory** (`advisory`): Educational consulting and workshops (professional-card: teal background)
-- **Business Consulting** (`consulting`): Data analysis and UX research (professional-card: teal background)
-- **Software Development** (`software`): Web applications and systems (professional-card: teal background)
-- **Contact** (`contact`): Contact information and social links
+- **News** (`news`): Latest news and announcements (`kv-list`: date / text)
+- **Biography** (`bio`): Career history (`kv-list`: period / role)
+- **Research** (`research`): Publications, presentations, invited talks (`pub-list`)
+- **Teaching** (`teaching`): Academic courses and classes
+- **School Advisory** (`advisory`): Educational consulting and workshops
+- **Business Consulting** (`consulting`): Data analysis and UX research
+- **Software Development** (`software`): Web applications and systems
+- **Awards & Trademarks** (`awards`): Awards, prizes, patents, and trademarks
+- **Contact** (`contact`): Email and social links (rendered from `email` + `siteContent.social`)
+
+Current affiliations live in the hero, not in a section: main titles in `profile.affiliations`, secondary ones (doctoral program, part-time teaching, coaching) in `profile.subAffiliations`.
+
+### Content Markup Classes
+
+Use these classes inside `content` strings so entries get the right layout:
+
+- `<ul class="pub-list">` — publications: one entry per row, separated by rules
+- `<span class="pub-type">…</span>` — optional publication-type label at the start of a `pub-list` item (e.g. 査読付き論文，国際論文誌)
+- `<ul class="kv-list">` with `<li><span class="kv-list__key">date</span><span class="kv-list__value">text</span></li>` — two-column date/text rows (stack on narrow screens). Use `<time class="kv-list__key" datetime="YYYY-MM-DD">` for news dates
+- Plain `<ul>` / nested `<ul>` / `<p>` / `<h3>` — everything else
 
 ## Development Guidelines
 
@@ -91,26 +128,27 @@ The website has the following main sections:
 - Use const/let, never var
 - Single quotes for strings
 - Semicolons are required
-- 4-space indentation in JavaScript
-- 2-space indentation in HTML/CSS
+- 4-space indentation in JavaScript and HTML
+- 2-space indentation in CSS
 
 ### CSS Conventions
 
-- Use CSS custom properties (variables) defined in `:root`
-- Follow BEM-like naming for card classes: `.card-{type}`
-- Responsive design: mobile-first approach
-- Grid areas for layout control
-- Use `!important` for card category background colors to ensure they override base `.card` styles
-- Card categories:
-  - `.academic-card`: Green background (`rgba(76, 175, 80, 0.1)`), green left border
-  - `.professional-card`: Teal background (`rgba(0, 150, 136, 0.1)`), teal left border
-  - Special cards like `.card-whats-new` can have custom backgrounds (e.g., white with orange border)
+- Use the CSS custom properties defined in `:root` of `css/main.css`:
+  - `--moegi` (`#006e54`): header/footer bar, section titles, links, list markers
+  - `--moegi-dark`: hover, h3 headings
+  - `--moegi-tint`: hero band; `--band`: section title bands
+  - `--ink` / `--ink-muted`: body / secondary text (both ≥ 7:1 contrast on white)
+  - `--rule`: thin dividers
+- BEM-like naming: `.site-header__inner`, `.section__title`, `.kv-list__key`
+- Keep the look text-first: flat bands and thin rules; no card shadows, rounded cards, gradients, or hover scaling
+- Grid tracks use `minmax(0, …)` and `.section__body` uses `overflow-wrap: anywhere`, so long URLs/DOIs never force horizontal scrolling — keep these when adding layout rules
+- Avoid `!important`; raise specificity with the `.section__body` prefix instead
 
 ### JavaScript Structure
 
 - `content.js`: Pure data object, no logic
-- `main.js`: Application initialization and core logic
-- `modal.js`: Modal dialog functionality
+- `main.js`: `SiteApp` renders the language switcher, nav, hero, sections, and footer, then wires the mobile menu
+- Content blocks have no click handlers: links behave as plain links (this is what prevents a link click from also triggering other UI)
 - All DOM manipulation happens after DOMContentLoaded
 
 ### Bilingual Content
@@ -119,48 +157,25 @@ The website has the following main sections:
 - `lang` attribute on `<html>` tag sets the language
 - JavaScript reads `document.documentElement.lang` to load appropriate content
 - Content object structure: `siteContent.ja` and `siteContent.en`
+- English (academic) name: **Tomohito N. Yamazaki** — use it for the site, metadata, and new outputs. Do not rewrite citations of already-published works; keep them exactly as published (e.g. "Yamazaki, T."). "Tomohito Yamazaki" stays only as a JSON-LD `alternateName`/keyword so older works remain findable
 
 ## Layout Architecture
 
-### Desktop Layout (> 768px)
-
-The bento grid uses a 4-column layout:
-
-```css
-grid-template-columns: repeat(4, 1fr);
-grid-template-areas:
-    "profile profile profile image"
-    "whatsnew activity1 activity2 awards"
-    "activity3 activity4 activity5 contact";
+```
+.site-header   sticky moegi bar: name · section nav · language switcher
+.hero          moegi-tint band: photo | name, reading, main titles, sub affiliations
+.section × n   .section__header (title band) + .section__body (reading column)
+.site-footer   moegi bar
 ```
 
-- Row 1: Profile (3 cols) + Profile Image (1 col)
-- Row 2: What's New, Teaching, Research, Awards (each 1 col)
-- Row 3: Advisory, Consulting, Software, Contact (each 1 col)
+- Reading column: `--content-width` (46rem); hero: `--wide-width` (62rem)
+- Anchor jumps clear the sticky header via `scroll-padding-top`
 
-### Tablet Layout (577px - 768px)
+### Breakpoints
 
-Two-column layout with specific arrangements.
-
-### Mobile Layout (< 576px)
-
-```css
-grid-template-columns: 1fr 1fr;
-grid-template-areas:
-    "profile profile"
-    "image whatsnew"
-    "activity1 activity2"
-    "awards activity3"
-    "activity4 activity5"
-    "contact contact";
-```
-
-**Key Mobile Considerations:**
-- All activity cards (teaching, research, awards, advisory, consulting, software) should be square (`aspect-ratio: 1/1`)
-- Profile and contact cards span both columns
-- Contact card should have `aspect-ratio: 3/1` for compact display
-- Avoid using `grid-column: 1 / -1` for activity cards unless they should span full width
-- Always check that grid-template-areas properly assigns each card to avoid overlapping
+- **≥ 1280px**: full nav in the header bar
+- **< 1280px**: nav collapses behind the "メニュー / Menu" toggle (dropdown panel). The English nav needs ~1230px with BIZ UDPMincho; if you add or lengthen nav labels, re-measure and update **both** the media query in `css/main.css` and `DESKTOP_NAV_QUERY` in `js/main.js`
+- **≤ 640px**: hero stacks (photo above text), `kv-list` rows stack, smaller site title
 
 ## Testing Instructions
 
@@ -173,134 +188,59 @@ Since this is a static site, testing is primarily manual:
    # Then navigate to http://localhost:8000
    ```
 
-2. **Test Both Languages**:
-   - Open `index.html` (Japanese)
-   - Open `index.en.html` (English)
-   - Verify all cards display correctly
-   - Test all modal popups
+2. **Test Both Languages** (and the AI page):
+   - Open `index.html` (Japanese), `index.en.html` (English), `index.ai.html`
+   - Verify every section renders and every nav link jumps to its section
    - Check language switcher functionality
 
 3. **Responsive Testing**:
-   - Test on mobile (< 576px) - **CRITICAL**: Check that cards don't overlap
-   - Test on tablet (577px - 768px)
-   - Test on desktop (> 768px)
-   - Verify bento grid layout adapts properly
-   - Check card aspect ratios at each breakpoint
+   - Test at 320, 375, 768, 1024, 1279, 1280, and 1440px wide
+   - **CRITICAL**: `document.documentElement.scrollWidth` must equal the viewport width (no horizontal scroll) at every width
+   - Check the mobile menu: opens, closes on link click / Escape / outside click, and resets when widening past 1280px
 
 4. **Content Verification**:
-   - All links should open in new tabs (`target="_blank"`)
-   - External links should have `rel="noopener noreferrer"`
+   - Links to other sites open in new tabs (`target="_blank"`, `rel="noopener noreferrer"`, added by main.js)
    - Dates should be formatted consistently
    - Japanese text should use proper typography
-   - Card background colors match their category (academic vs professional)
 
 ## Common Tasks
 
-### Adding a New News Item to "What's New"
+### Adding a New News Item
 
-1. Add to `PROFILE.md` under `## 新着ニュース / What's New`:
+1. Add to `PROFILE.md` under `## 新着情報 / What's New`:
    ```markdown
    - YYYY年MM月DD日 [Japanese description with link if applicable]
    - Month DD, YYYY [English description with link if applicable]
    ```
 
-2. Update `js/content.js` in the `whatsNew` modal content:
-   ```javascript
-   // Japanese section (ja.modals.whatsNew.content)
-   <li><strong>YYYY年MM月DD日</strong> [description]</li>
-   
-   // English section (en.modals.whatsNew.content)
-   <li><strong>Month DD, YYYY</strong> [description]</li>
+2. Add a row at the top of the `news` section's `kv-list` in `js/content.js` (ja and en):
+   ```html
+   <li>
+       <time class="kv-list__key" datetime="YYYY-MM-DD">YYYY年MM月DD日</time>
+       <p class="kv-list__value">[description]</p>
+   </li>
    ```
 
 ### Adding a New Publication to Research
 
-1. Add to `PROFILE.md` under appropriate research subsection
-2. Update `js/content.js` research modal in both ja and en sections
-3. Follow citation format consistently
-4. Ensure author names, year, title, venue are accurate
+1. Add to `PROFILE.md` under the appropriate research subsection
+2. Add an `<li>` to the matching `pub-list` in the `research` section (ja and en); prefix with `<span class="pub-type">…</span>` when the publication type is known
+3. Follow citation format consistently; ensure author names, year, title, venue are accurate
+4. Re-embed PROFILE.md into `index.ai.html`
 
 ### Adding a New Training Session to Advisory
 
 1. Add to `PROFILE.md` under `### 学校・先生のための研修`
-2. Update `js/content.js` advisory modal
+2. Update the `advisory` section in `js/content.js`
 3. Include date, description, and location
-4. Maintain chronological order (newest first or oldest first, be consistent)
+4. Maintain chronological order
 
-### Adding a New Activity Card
+### Adding a New Section
 
-This is a major structural change. Steps:
-
-1. **Update PROFILE.md**:
-   - Add new section or subsection with content in both Japanese and English
-   - Ensure consistent formatting and structure
-
-2. **Update content.js**:
-   - Add card definition in both `ja.cards` and `en.cards`:
-     ```javascript
-     cardName: {
-         title: "日本語タイトル",
-         subtitle: "English Subtitle",
-         summary: "カードに表示される概要文"
-     }
-     ```
-   - Add modal definition in both `ja.modals` and `en.modals`:
-     ```javascript
-     cardName: {
-         title: "モーダルタイトル",
-         content: `<h3>HTML content here</h3>`
-     }
-     ```
-
-3. **Update HTML files**:
-   - Add card HTML to both `index.html` and `index.en.html`:
-     ```html
-     <div class="card [category]-card activity-card card-{name}" data-card="{name}">
-         <div class="card-header">
-             <h2 class="card-title">タイトル</h2>
-             <div class="card-subtitle">Subtitle</div>
-         </div>
-         <div class="card-icon">
-             <i class="fas fa-{icon-name}"></i>
-         </div>
-         <div class="card-body">
-             概要文
-         </div>
-     </div>
-     ```
-   - Choose appropriate category class: `academic-card` or `professional-card`
-   - Include proper `data-card` attribute matching content.js key
-   - Add appropriate icon from Font Awesome
-
-4. **Update CSS (css/main.css)**:
-   - Add grid-area assignment:
-     ```css
-     .card-{name} {
-         grid-area: {areaName};
-     }
-     ```
-   - Update `grid-template-areas` in `.bento-grid` for **all breakpoints**:
-     - Desktop (default)
-     - Tablet (`@media (max-width: 768px)`)
-     - Mobile (`@media (max-width: 576px)`)
-   - If the card needs special styling (like `.card-whats-new`):
-     ```css
-     .card-{name} {
-         background-color: #color !important;
-         border-left: 4px solid #borderColor;
-     }
-     ```
-   - For mobile layout, decide if card should:
-     - Be square (1 col): include in grid like `"activity1 activity2"`
-     - Span full width (2 cols): include in grid like `"cardname cardname"`
-     - Set appropriate `aspect-ratio` for mobile in media query if different from desktop
-
-5. **Test thoroughly**:
-   - Check desktop layout
-   - **CRITICAL**: Check mobile layout for overlapping cards
-   - Verify background colors match category
-   - Test modal opens correctly
-   - Check both Japanese and English versions
+1. Add the content to `PROFILE.md` (Japanese and English)
+2. Add a section object to `ja.sections` and `en.sections` in `js/content.js` at the desired position (`id`, `nav`, `title`, optional `subtitle`/`lead`, `content`)
+3. The nav link and section are rendered automatically — no HTML or CSS changes needed
+4. A new nav label widens the header: re-check the 1280px breakpoint (see Breakpoints)
 
 ## Deployment
 
@@ -322,7 +262,7 @@ This site is deployed via GitHub Pages:
 
 ## Security Considerations
 
-- All external links must include `rel="noopener noreferrer"`
+- All external links must include `rel="noopener noreferrer"` (handled centrally in main.js)
 - No sensitive data should be committed (API keys, credentials, etc.)
 - Email is public and intentionally displayed
 - Images should be optimized before committing
@@ -330,70 +270,52 @@ This site is deployed via GitHub Pages:
 ## SEO and Metadata
 
 - Both HTML files have comprehensive meta tags
-- Structured data (JSON-LD) for Person and ProfessionalService
-- Language alternates properly configured
+- Structured data (JSON-LD) for Person and ProfessionalService. The Person node mirrors the hero: `worksFor` (main titles + part-time posts), `affiliation` (Keio doctoral program), and `sameAs` (the profiles in `siteContent.social`) — keep these in sync with `profile.affiliations` / `profile.subAffiliations`
+- Language alternates: `index.html` and `index.en.html` form the hreflang pair, with `x-default` → `index.en.html`. `index.ai.html` is not a translation, so it stays out of the hreflang cluster
+
+### Crawler and AI-agent access
+
+`index.html` / `index.en.html` render sections with JavaScript, and most AI crawlers do not run JavaScript. They get the full content from these static sources instead:
+
+- `PROFILE.md` — served raw as `text/markdown` by GitHub Pages; advertised via `<link rel="alternate" type="text/markdown">` in every head
+- `index.ai.html` — PROFILE.md embedded as static HTML, linked from the `<noscript>` fallback and listed in `sitemap.xml`
+- `llms.txt` — short site index (name forms, current titles, key links); `robots.txt` points to it
 - Canonical URLs set correctly
 - Open Graph and Twitter Card metadata included
+- Update `sitemap.xml` `<lastmod>` when content changes
 
 ## Common Pitfalls and Solutions
 
-### Mobile Layout Issues
+### Horizontal Scrolling on Narrow Screens
 
-**Problem**: Cards overlapping or not displaying correctly on mobile
-**Causes**:
-1. `grid-template-areas` defining cards in same position (e.g., `"activity4 activity5"` when both should span full width)
-2. Conflicting `grid-column` declarations in mobile media queries
-3. Incorrect aspect ratios
+**Cause**: a long unbreakable string (URL, DOI) or a grid track without `minmax(0, …)`
+**Solution**: keep content inside `.section__body` (which wraps anywhere) and use `minmax(0, 1fr)` for grid columns
 
-**Solutions**:
-- For full-width cards on mobile, use `"cardname cardname"` in grid-template-areas
-- For side-by-side square cards, use `"card1 card2"` and ensure `aspect-ratio: 1/1`
-- Remove `grid-column: 1 / -1` declarations for cards that should be square on mobile
-- Always test mobile layout after adding/modifying cards
+### Header Overflow Just Above the Breakpoint
 
-### Background Color Not Applying
+**Cause**: nav labels got longer than the space available at the 1280px breakpoint
+**Solution**: shorten the `nav` label or raise the breakpoint in both `css/main.css` and `js/main.js`
 
-**Problem**: Card background color not showing despite having `academic-card` or `professional-card` class
+### Link Click Triggers Other UI
 
-**Cause**: Base `.card` style has `background-color: var(--card-bg)` which overrides category colors
-
-**Solution**: Use `!important` in category classes:
-```css
-.academic-card {
-    background-color: rgba(76, 175, 80, 0.1) !important;
-}
-```
-
-### Inconsistent Card Sizes on Mobile
-
-**Problem**: Some cards appear larger or smaller than others on mobile
-
-**Cause**: Inconsistent aspect-ratio declarations or missing aspect-ratio overrides in mobile media query
-
-**Solution**: 
-- Ensure all activity cards have `aspect-ratio: 1/1` in mobile media query
-- Full-width cards (contact) should have consistent aspect-ratio (e.g., `3/1`)
-- Explicitly set aspect-ratios for each card type in mobile media query if needed
+**Cause**: a click handler on an element that contains links (the old card + modal design opened a dialog while the link opened a new tab)
+**Solution**: do not attach click handlers to content containers; keep links as plain anchors
 
 ## Notes for AI Coding Agents
 
 - **Always** check `PROFILE.md` first when updating content
 - Maintain bilingual parity - if you update Japanese, update English too
+- Keep `index.ai.html`'s embedded PROFILE.md in sync
 - Test changes by viewing the actual HTML files in a browser
 - Preserve existing code style and structure
-- Keep grid layout responsive across **all** device sizes (desktop, tablet, mobile)
-- Modal content should be more detailed than card summaries
-- Use Font Awesome icon classes for card icons
+- **CRITICAL**: After layout changes, verify there is no horizontal scrolling at any width from 320px up
 - Date formats must be culturally appropriate (Japanese vs English conventions)
-- **CRITICAL**: When modifying CSS grid layouts, update ALL breakpoints (desktop, tablet, mobile)
-- Use browser DevTools to test mobile layout (don't just resize browser window)
-- When adding `!important` to CSS, document why it's needed
-- Card categories (academic vs professional) determine background color and left border
-- The "What's New" card has special styling (white background, orange border) to stand out
+- Keep the design text-first and moegi-centered; avoid card/bento styling
 
 ## Links and Resources
 
 - **Live Site**: https://tomohitoy.com
 - **GitHub Repository**: https://github.com/tomohitoy/tomohitoy.github.io
+- **Design Reference**: https://www.susancarey.net/
 - **Font Awesome Icons**: https://fontawesome.com/icons
 - **Google Fonts**: https://fonts.google.com/

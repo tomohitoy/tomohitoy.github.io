@@ -1,0 +1,37 @@
+# Tomohito N. Yamazaki (山﨑 智仁)
+
+> Personal website of Tomohito N. Yamazaki (山﨑 智仁, やまざき ともひと), a research-practitioner in alternative education, programming education, and learning science, based in Japan. The full profile (Japanese and English) is available as Markdown at https://tomohitoy.com/PROFILE.md.
+
+Name forms: "Tomohito N. Yamazaki" is the English academic name used from 2026 onward. Earlier publications list the same person as "Tomohito Yamazaki" or "Yamazaki, T.". Japanese: 山﨑 智仁 (also written 山崎 智仁).
+
+Current positions:
+
+- Lecturer, School of Design Engineering Preparatory Office, Tokyo City University (東京都市大学 創発デザイン工学環設置準備室 講師)
+- CEO, Hokkisha Inc. (一般社団法人発起社 代表理事)
+- Researcher, Hillock Primary and Secondary School (ヒロック初等部中等部 リサーチャー)
+
+Other affiliations:
+
+- PhD Candidate, Graduate School of Media and Governance, Keio University (慶應義塾大学大学院政策・メディア研究科 後期博士課程)
+- Part-time Lecturer, Faculty of Engineering, Takushoku University (拓殖大学工学部 非常勤講師)
+- Educational Coach, School of Human Sciences, Waseda University (早稲田大学人間科学部 教育コーチ)
+
+The pages index.html and index.en.html render their content with JavaScript. For plain-text access, use PROFILE.md or index.ai.html, which contain the same information.
+
+## Profile
+
+- [PROFILE.md](https://tomohitoy.com/PROFILE.md): Source of truth for the whole site: news, biography, research, teaching, school advisory, consulting, software, awards, and contact (Japanese and English, Markdown)
+- [AI-oriented profile page](https://tomohitoy.com/index.ai.html): PROFILE.md embedded as static HTML, with notes on name forms and sources
+- [Website (Japanese)](https://tomohitoy.com/index.html): Main site for human readers
+- [Website (English)](https://tomohitoy.com/index.en.html): English version of the main site
+
+## Research
+
+- [researchmap](https://researchmap.jp/tomohitoy): Full list of publications and presentations, with author-accepted manuscripts where available
+- ['mitory': A Participatory Ethnography Platform for Capturing Teachers' Scaffolding and Fading Strategies](https://researchmap.jp/tomohitoy/published_papers/55436512): Peer-reviewed full paper, ICQE 2026 (Advances in Quantitative Ethnography, CCIS vol. 3227, Springer), https://doi.org/10.1007/978-3-032-44026-6_11
+- [Broadening science inquiry: a longitudinal lesson study on scaffolding Gen-taiken (living experience) in a Japanese microschool](https://researchmap.jp/tomohitoy/published_papers/54901815): Peer-reviewed article, International Journal for Lesson and Learning Studies, Vol. 15 No. 4, pp. 484–500 (2026), https://doi.org/10.1108/IJLLS-02-2026-0064
+
+## Optional
+
+- [GitHub](https://github.com/tomohitoy): Software projects
+- [X (Twitter)](https://twitter.com/tomohitoy): @tomohitoy
