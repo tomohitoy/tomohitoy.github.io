@@ -1,5 +1,5 @@
 /**
- * Content for Tomohito N. Yamazaki's website
+ * Content for Tomohito Yamazaki's website
  * All text content in Japanese and English. Pure data, no logic.
  *
  * Source of truth: PROFILE.md. Update PROFILE.md first, then mirror it here.
@@ -17,7 +17,7 @@ const siteContent = {
     // Japanese content
     ja: {
         meta: {
-            title: '山﨑 智仁 | Tomohito N. Yamazaki | Research-Practitioner',
+            title: '山﨑 智仁 | Tomohito Yamazaki | Research-Practitioner',
             description: '山﨑 智仁 (やまざき ともひと)のプロフィール，活動内容，連絡先をまとめたポートフォリオサイト'
         },
         languageSwitcher: {
@@ -31,7 +31,7 @@ const siteContent = {
         },
         profile: {
             name: '山﨑 智仁',
-            reading: 'やまざき ともひと / Tomohito N. Yamazaki',
+            reading: 'やまざき ともひと / Tomohito Yamazaki',
             affiliations: [
                 '東京都市大学 創発デザイン工学環設置準備室 講師',
                 '<a href="https://hokkisha.or.jp/">一般社団法人発起社</a> 代表理事',
@@ -321,15 +321,15 @@ const siteContent = {
             }
         ],
         footer: {
-            copyright: '© 2026 Tomohito N. Yamazaki'
+            copyright: '© 2026 Tomohito Yamazaki'
         }
     },
 
     // English content
     en: {
         meta: {
-            title: 'Tomohito N. Yamazaki | Research-Practitioner',
-            description: "Portfolio website featuring Tomohito N. Yamazaki's profile, activities, and contact information"
+            title: 'Tomohito Yamazaki | Research-Practitioner',
+            description: "Portfolio website featuring Tomohito Yamazaki's profile, activities, and contact information"
         },
         languageSwitcher: {
             ja: '日本語',
@@ -341,7 +341,7 @@ const siteContent = {
             menuClose: 'Close'
         },
         profile: {
-            name: 'Tomohito N. Yamazaki',
+            name: 'Tomohito Yamazaki',
             reading: '山﨑 智仁',
             affiliations: [
                 'Lecturer, School of Design Engineering Preparatory Office, Tokyo City University',
@@ -419,7 +419,7 @@ const siteContent = {
 
                     <h3>Contributed Articles</h3>
                     <ul class="pub-list">
-                        <li><span class="pub-type">Contributed article, education magazine</span>Yamazaki, T. N. (2026). "AI and Support for 'Diverse Children': Guaranteeing AI and 'Self-Making'" (in Japanese). <em>Kyoshoku Kenshu</em>, January 2027 issue (Special Feature 1: "AI, a Changing World, and the Future of Schools"), p. 30. Kyoiku Kaihatsu Kenkyujo.</li>
+                        <li><span class="pub-type">Contributed article, education magazine</span>Yamazaki, T. (2026). "AI and Support for 'Diverse Children': Guaranteeing AI and 'Self-Making'" (in Japanese). <em>Kyoshoku Kenshu</em>, January 2027 issue (Special Feature 1: "AI, a Changing World, and the Future of Schools"), p. 30. Kyoiku Kaihatsu Kenkyujo.</li>
                     </ul>
 
                     <h3>Miscellaneous</h3>
@@ -622,7 +622,7 @@ const siteContent = {
             }
         ],
         footer: {
-            copyright: '© 2026 Tomohito N. Yamazaki'
+            copyright: '© 2026 Tomohito Yamazaki'
         }
     },
 
