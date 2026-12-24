@@ -54,6 +54,10 @@ const siteContent = {
                 content: `
                     <ul class="kv-list">
                         <li>
+                            <time class="kv-list__key" datetime="2026-12-18">2026年12月18日</time>
+                            <p class="kv-list__value">教育専門誌『教職研修』2027年1月号（教育開発研究所，p.30）に，<a href="#research">寄稿記事</a>「『多様な子ども』支援とAI—AIと『自分づくり』を保障する」（特集1「AIと変わる世界、学校の未来」）が掲載されました．</p>
+                        </li>
+                        <li>
                             <time class="kv-list__key" datetime="2026-12-09">2026年12月9日</time>
                             <p class="kv-list__value"><a href="#research">研究業績</a>に新たに5件を追加しました（国際誌論文1件，ICQE2026 フルペーパー，口頭発表1件，WALS2026 Teacher Talk 3件）．</p>
                         </li>
@@ -104,6 +108,11 @@ const siteContent = {
                         <li><span class="pub-type">国際学会，TeacherTalk 口頭発表</span>Gokita, Y., & Yamazaki, T. (2026). Overcoming the "Language Wall" for Invisible Organ Systems: A Case Study of Visualization and Simulation Experiments. Teacher Talk presented at the World Association of Lesson Studies (WALS) 2026, Online, November 4, 2026.</li>
                         <li><span class="pub-type">国際学会フルペーパー口頭発表（査読付き）</span>Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025</li>
                         <li>Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011</li>
+                    </ul>
+
+                    <h3>寄稿記事</h3>
+                    <ul class="pub-list">
+                        <li><span class="pub-type">教育専門誌，寄稿記事</span>山﨑智仁（2026）「『多様な子ども』支援とAI—AIと『自分づくり』を保障する」『教職研修』2027年1月号（特集1「AIと変わる世界、学校の未来」），p.30，教育開発研究所．</li>
                     </ul>
 
                     <h3>その他</h3>
@@ -354,6 +363,10 @@ const siteContent = {
                 content: `
                     <ul class="kv-list">
                         <li>
+                            <time class="kv-list__key" datetime="2026-12-18">December 18, 2026</time>
+                            <p class="kv-list__value">My <a href="#research">contributed article</a> "AI and Support for 'Diverse Children': Guaranteeing AI and 'Self-Making'" (in Japanese) appeared in the January 2027 issue of the education journal <em>Kyoshoku Kenshu</em> (Kyoiku Kaihatsu Kenkyujo, p. 30), in Special Feature 1, "AI, a Changing World, and the Future of Schools."</p>
+                        </li>
+                        <li>
                             <time class="kv-list__key" datetime="2026-12-09">December 9, 2026</time>
                             <p class="kv-list__value">Added five new <a href="#research">research outputs</a> (one international journal article, one ICQE2026 full paper with an oral presentation, and three WALS2026 Teacher Talks).</p>
                         </li>
@@ -402,6 +415,11 @@ const siteContent = {
                         <li><span class="pub-type">Teacher Talk, oral presentation (international conference)</span>Gokita, Y., & Yamazaki, T. (2026). Overcoming the "Language Wall" for Invisible Organ Systems: A Case Study of Visualization and Simulation Experiments. Teacher Talk presented at the World Association of Lesson Studies (WALS) 2026, Online, November 4, 2026.</li>
                         <li><span class="pub-type">Peer-reviewed full paper, oral presentation (international conference)</span>Yamazaki, T (2024), Opening the Door to Science: Designing Activities and Scaffolding Questions for Inquiry-Based Science Learning in Primary Micro-Schools, Paper Accepted for Oral Presentation at World Association of Lesson and Learning Studies 2025 (WALS2025), Hiroshima, Japan, Nov. 2025</li>
                         <li>Iba T, Ichikawa C, Sakamoto M, Yamazaki T (2011), Pedagogical Patterns for Creative Learning, Paper Presented at 18th Conference on Pattern Language of Programs, Portland(OR, US), Oct., 2011</li>
+                    </ul>
+
+                    <h3>Contributed Articles</h3>
+                    <ul class="pub-list">
+                        <li><span class="pub-type">Contributed article, education magazine</span>Yamazaki, T. N. (2026). "AI and Support for 'Diverse Children': Guaranteeing AI and 'Self-Making'" (in Japanese). <em>Kyoshoku Kenshu</em>, January 2027 issue (Special Feature 1: "AI, a Changing World, and the Future of Schools"), p. 30. Kyoiku Kaihatsu Kenkyujo.</li>
                     </ul>
 
                     <h3>Miscellaneous</h3>
