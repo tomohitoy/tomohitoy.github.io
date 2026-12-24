@@ -1,4 +1,4 @@
-# 山﨑 智仁 （やまざき ともひと） Tomohito N. Yamazaki
+# 山﨑 智仁 （やまざき ともひと） Tomohito Yamazaki
 
 東京都市大学 創発デザイン工学環設置準備室 講師
 [一般社団法人発起社](http://hokkisha.or.jp/) 代表理事

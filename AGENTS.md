@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is a personal portfolio website for Tomohito N. Yamazaki (山﨑 智仁), a Research-Practitioner in alternative education, programming education, and learning science. The website is bilingual (Japanese and English) and uses a text-first, single-column academic layout (design reference: https://www.susancarey.net/) built around the image color 萌葱色 (moegi, `#006e54`). All activities — news, biography, research, teaching, school advisory, consulting, software development, awards, and contact — are shown inline on one page with in-page navigation.
+This is a personal portfolio website for Tomohito Yamazaki (山﨑 智仁), a Research-Practitioner in alternative education, programming education, and learning science. The website is bilingual (Japanese and English) and uses a text-first, single-column academic layout (design reference: https://www.susancarey.net/) built around the image color 萌葱色 (moegi, `#006e54`). All activities — news, biography, research, teaching, school advisory, consulting, software development, awards, and contact — are shown inline on one page with in-page navigation.
 
 ### Technology Stack
 
@@ -157,7 +157,7 @@ Use these classes inside `content` strings so entries get the right layout:
 - `lang` attribute on `<html>` tag sets the language
 - JavaScript reads `document.documentElement.lang` to load appropriate content
 - Content object structure: `siteContent.ja` and `siteContent.en`
-- English (academic) name: **Tomohito N. Yamazaki** — use it for the site, metadata, and new outputs. Do not rewrite citations of already-published works; keep them exactly as published (e.g. "Yamazaki, T."). "Tomohito Yamazaki" stays only as a JSON-LD `alternateName`/keyword so older works remain findable
+- English name: **Tomohito Yamazaki** — no middle initial. Use it for the site, metadata, and new outputs, and use "Yamazaki, T." in English citations. Keep citations of already-published works exactly as published
 
 ## Layout Architecture
 

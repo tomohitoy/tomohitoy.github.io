@@ -1,8 +1,8 @@
-# Tomohito N. Yamazaki (山﨑 智仁)
+# Tomohito Yamazaki (山﨑 智仁)
 
-> Personal website of Tomohito N. Yamazaki (山﨑 智仁, やまざき ともひと), a research-practitioner in alternative education, programming education, and learning science, based in Japan. The full profile (Japanese and English) is available as Markdown at https://tomohitoy.com/PROFILE.md.
+> Personal website of Tomohito Yamazaki (山﨑 智仁, やまざき ともひと), a research-practitioner in alternative education, programming education, and learning science, based in Japan. The full profile (Japanese and English) is available as Markdown at https://tomohitoy.com/PROFILE.md.
 
-Name forms: "Tomohito N. Yamazaki" is the English academic name used from 2026 onward. Earlier publications list the same person as "Tomohito Yamazaki" or "Yamazaki, T.". Japanese: 山﨑 智仁 (also written 山崎 智仁). ORCID iD: 0000-0001-8465-3516 (https://orcid.org/0000-0001-8465-3516).
+Name forms: the English name is "Tomohito Yamazaki" (no middle initial); publications cite it as "Yamazaki, T.". Japanese: 山﨑 智仁 (also written 山崎 智仁). ORCID iD: 0000-0001-8465-3516 (https://orcid.org/0000-0001-8465-3516).
 
 Current positions:
 

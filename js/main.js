@@ -1,5 +1,5 @@
 /**
- * Main JavaScript for Tomohito N. Yamazaki's website
+ * Main JavaScript for Tomohito Yamazaki's website
  *
  * Renders the header navigation, hero, and every page section from
  * `siteContent` (js/content.js). All content is shown inline on one page,
