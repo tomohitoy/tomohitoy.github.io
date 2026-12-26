@@ -37,9 +37,9 @@ const siteContent = {
                 summary: "教育現場での探究型学習やPBL，ICT活用を支援します．"
             },
             consulting: {
-                title: "コンサルティング",
-                subtitle: "Business Consulting",
-                summary: "ビジネスデータを統計的に分析し，課題発見・解決を支援します．"
+                title: "事業支援",
+                subtitle: "Business Support",
+                summary: "データ分析とユーザー調査を通じて，事業の課題発見・解決を支援します．"
             },
             software: {
                 title: "ソフトウェア開発",
@@ -183,22 +183,22 @@ const siteContent = {
                 `
             },
             consulting: {
-                title: "コンサルティング",
+                title: "事業支援",
                 content: `
-                    <h3>様々な大企業さまのビジネスデータを解析し，課題発見・解決策を支援するコンサルティングをしています．</h3>
+                    <h3>企業や組織の事業課題に対し，データ分析とユーザー調査を通じて，課題の発見から解決策の検討までを支援しています．</h3>
                     
                     <ul>
-                        <li>調査設計・統計解析・レポーティングまでの一気通貫コンサルティング</li>
-                        <li>統計データ解析（検定による効果検証やモデリングによる予測など）</li>
-                        <li>計算機科学・自然言語処理・機械学習手法を活用したデータマイニング</li>
-                        <li>インタビュー調査・質的調査・文化人類学的手法を用いたUXデザイン</li>
+                        <li>調査設計から統計解析・レポート作成まで，一貫した調査・分析支援</li>
+                        <li>統計解析による施策の効果検証と予測モデルの構築</li>
+                        <li>計算機科学，自然言語処理，機械学習を活用したデータマイニング</li>
+                        <li>インタビューや質的調査，文化人類学的手法に基づくUXデザイン</li>
                     </ul>
                     
-                    <h3>データ解析</h3>
+                    <h3>データ分析の実績</h3>
                     <ul>
                         <li>医療スタートアップ - 製薬企業との共同研究（レセプトデータのデータマイニング）</li>
                         <li>大手予備校 - 高校教員向けマーケティング調査（調査設計・統計解析・質的分析）</li>
-                        <li>大手予備校 - 大学データ活用アドバイザリー業務（調査設計・コンサルティング）</li>
+                        <li>大手予備校 - 大学データ活用アドバイザリー業務（調査設計・データ活用支援）</li>
                         <li>通信会社 - 顧客満足度調査（クラスター分析を活用した顧客カテゴライズ）</li>
                         <li>特殊法人 - 市場調査・経営戦略（点推定を用いた売上予測）</li>
                         <li>金融 - 顧客フィードバック分析（テキストマイニング手法による異常値検知）</li>
@@ -206,10 +206,10 @@ const siteContent = {
                         <li>貿易会社スタートアップラボ - ユーザー調査・分析（調査設計・統計解析）</li>
                     </ul>
                     
-                    <h3>ユーザー調査</h3>
+                    <h3>ユーザー調査・UXデザインの実績</h3>
                     <ul>
-                        <li>株式会社エキュメノポリス - （管理画面開発のためのUser Experience設計）</li>
-                        <li>株式会社コンセント - マーケティング調査にかかる，アドバイザリー・定性調査支援</li>
+                        <li>株式会社エキュメノポリス - 管理画面開発におけるUX設計</li>
+                        <li>株式会社コンセント - マーケティング調査におけるアドバイザリー・定性調査支援</li>
                     </ul>
                 `
             },
@@ -352,9 +352,9 @@ const siteContent = {
                 summary: "Provides inquiry-based learning and digitalization training and support."
             },
             consulting: {
-                title: "Business Consulting",
-                subtitle: "Data Analysis",
-                summary: "Analyzes business data to problem identification and solutions."
+                title: "Business Support",
+                subtitle: "Data Analysis & UX",
+                summary: "Supports business problem-solving through data analysis and user research."
             },
             software: {
                 title: "Software Development",
@@ -499,22 +499,22 @@ const siteContent = {
                 `
             },
             consulting: {
-                title: "Business Consulting",
+                title: "Business Support",
                 content: `
-                    <h3>Analyzes business data to problem identification and solutions.</h3>
+                    <h3>I help companies and organizations identify business challenges and explore solutions through data analysis and user research.</h3>
                     
                     <ul>
-                        <li>End-to-end consulting from survey design to statistical analysis and reporting</li>
-                        <li>Statistical data analysis (specializing in generalized linear models and Bayesian modeling using glm and Stan for testing and predictive model construction)</li>
+                        <li>End-to-end research and analysis support, from survey design to statistical analysis and reporting</li>
+                        <li>Statistical analysis to evaluate effects and build predictive models, including generalized linear models and Bayesian modeling with glm and Stan</li>
                         <li>Data mining using computer science, natural language processing, and machine learning methods</li>
                         <li>UX design using interview surveys, qualitative research, and cultural anthropological methods</li>
                     </ul>
                     
-                    <h3>Data Analysis</h3>
+                    <h3>Data Analysis Projects</h3>
                     <ul>
                         <li>Medical startup - Joint research with pharmaceutical companies (data mining of receipt data)</li>
                         <li>Prep school - Marketing survey for high school teachers (survey design, statistical analysis, qualitative analysis)</li>
-                        <li>Prep school - University data utilization advisory services (survey design, consulting)</li>
+                        <li>Prep school - University data utilization advisory services (survey design and data utilization support)</li>
                         <li>Telecommunications company - Customer satisfaction survey (customer categorization using cluster analysis)</li>
                         <li>Special corporation - Market research and business strategy (sales forecasting using point estimation)</li>
                         <li>Finance - Customer feedback analysis (anomaly detection using text mining methods)</li>
@@ -522,9 +522,9 @@ const siteContent = {
                         <li>Trading company startup lab - User survey and analysis (survey design, statistical analysis)</li>
                     </ul>
                     
-                    <h3>User Research</h3>
+                    <h3>User Research & UX Design Projects</h3>
                     <ul>
-                        <li>Equmenopolis Inc. - (User Experience design for admin panel development)</li>
+                        <li>Equmenopolis Inc. - UX design for admin panel development</li>
                         <li>Concent Inc. - Advisory and qualitative research support for marketing surveys</li>
                     </ul>
                 `
