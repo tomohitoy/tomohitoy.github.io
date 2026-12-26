@@ -20,7 +20,7 @@ The pages index.html and index.en.html render their content with JavaScript. For
 
 ## Profile
 
-- [PROFILE.md](https://tomohitoy.com/PROFILE.md): Source of truth for the whole site: news, biography, research, teaching, school advisory, consulting, software, awards, and contact (Japanese and English, Markdown)
+- [PROFILE.md](https://tomohitoy.com/PROFILE.md): Source of truth for the whole site: news, biography, research, teaching, school advisory, business support, software, awards, and contact (Japanese and English, Markdown)
 - [AI-oriented profile page](https://tomohitoy.com/index.ai.html): PROFILE.md embedded as static HTML, with notes on name forms and sources
 - [Website (Japanese)](https://tomohitoy.com/index.html): Main site for human readers
 - [Website (English)](https://tomohitoy.com/index.en.html): English version of the main site
