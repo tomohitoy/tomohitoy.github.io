@@ -23,6 +23,8 @@ tomohitoy.github.io/
 ├── PROFILE.md              # Source of truth for all profile content (bilingual)
 ├── AGENTS.md               # This file - instructions for AI coding agents
 ├── README.md               # Human-readable project documentation
+├── favicon.svg             # Favicon: moegi in light mode, white in dark mode
+├── favicon.ico             # Favicon fallback (moegi, 16/32/48px)
 ├── css/
 │   ├── main.css           # All site styles (header, hero, sections, responsive rules)
 │   └── reset.css          # CSS reset
@@ -281,6 +283,7 @@ This site is deployed via GitHub Pages:
 - `index.ai.html` — PROFILE.md embedded as static HTML, linked from the `<noscript>` fallback and listed in `sitemap.xml`
 - `llms.txt` — short site index (name forms, current titles, key links); `robots.txt` points to it
 - Canonical URLs set correctly
+- Favicon: all three HTML heads link `favicon.ico` (`sizes="32x32"`) first, then `favicon.svg`. The SVG switches `#006e54` / `#ffffff` itself with `prefers-color-scheme`; if the artwork or `--moegi` changes, regenerate the ICO from the SVG too
 - Open Graph and Twitter Card metadata included
 - Update `sitemap.xml` `<lastmod>` when content changes
 
